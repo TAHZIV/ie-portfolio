@@ -1,0 +1,5 @@
+,holding_cost,downtime_cost,total_cost,fill_rate
+"A. 95% everywhere, smoothing forecast",402837.878,725984.0,1128821.878,0.98
+"B. 95% everywhere, fleet-aware forecast",447446.844,56378.0,503824.844,0.998
+"C. Per-part service levels, fleet-aware",475411.272,15547.0,490958.272,0.999
+D. C + one shared pool,393068.62,2135166.0,2528234.62,1.0

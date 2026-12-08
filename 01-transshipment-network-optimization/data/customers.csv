@@ -1,0 +1,21 @@
+name,lat,lon,avg_demand_tons
+"Milwaukee, WI",43.04,-87.91,101
+"Madison, WI",43.07,-89.4,265
+"Peoria, IL",40.69,-89.59,237
+"Springfield, IL",39.8,-89.65,185
+"Champaign, IL",40.12,-88.24,183
+"Edwardsville, IL",38.81,-89.95,286
+"Evansville, IN",37.97,-87.57,100
+"Fort Wayne, IN",41.08,-85.14,247
+"Louisville, KY",38.25,-85.76,128
+"Lexington, KY",38.04,-84.5,102
+"Nashville, TN",36.16,-86.78,206
+"Little Rock, AR",34.75,-92.29,314
+"Des Moines, IA",41.59,-93.62,256
+"Omaha, NE",41.26,-95.93,262
+"Wichita, KS",37.69,-97.34,252
+"Tulsa, OK",36.15,-95.99,268
+"Cincinnati, OH",39.1,-84.51,203
+"Dayton, OH",39.76,-84.19,110
+"Detroit, MI",42.33,-83.05,281
+"Grand Rapids, MI",42.96,-85.67,188

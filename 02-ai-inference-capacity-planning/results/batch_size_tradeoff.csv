@@ -1,0 +1,9 @@
+batch_size,tokens_per_sec_per_user,tokens_per_sec_per_gpu,mean_seconds_per_request,gpus_needed_at_peak,meets_speed_sla,cost_per_day_if_static
+4,64.103,256.41,3.253,34,True,2448.0
+8,52.083,416.667,3.973,21,True,1512.0
+16,37.879,606.061,5.413,15,True,1080.0
+24,29.762,714.286,6.853,12,True,864.0
+32,24.51,784.314,8.293,11,True,792.0
+40,20.833,833.333,9.733,11,True,792.0
+48,18.116,869.565,11.173,10,False,720.0
+64,14.368,919.54,14.053,10,False,720.0

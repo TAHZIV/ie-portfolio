@@ -1,0 +1,9 @@
+part,unit_cost,lead_time_weeks,critical_ratio,service_level_used
+GPU module,25000,6,0.9668,0.9668
+NVLink switch tray,8000,8,0.9891,0.9891
+Power supply,600,3,0.9992,0.999
+Fan module,120,2,0.9998,0.999
+400G network card,1200,4,0.9984,0.9984
+NVMe SSD,400,2,0.9995,0.999
+Memory DIMM,250,2,0.9997,0.999
+Coolant pump,900,4,0.9988,0.9988

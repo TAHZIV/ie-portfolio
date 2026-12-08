@@ -1,0 +1,9 @@
+part,safety_units_separate,safety_units_pooled,value_separate,value_pooled,holding_saved_26wk,breakeven_delay_hours
+GPU module,52.94,32.56,1323545.01,814012.83,63691.52,2.1
+NVLink switch tray,17.53,10.33,140221.67,82663.65,7194.75,3.16
+Power supply,30.88,17.45,18529.64,10470.34,1007.41,0.11
+Fan module,41.02,25.22,4922.28,3026.93,236.92,0.01
+400G network card,30.85,15.76,37019.1,18916.23,2262.86,0.37
+NVMe SSD,18.18,11.91,7272.82,4762.21,313.83,0.09
+Memory DIMM,41.84,24.99,10460.27,6247.5,526.6,0.04
+Coolant pump,26.64,16.07,23974.74,14460.85,1189.24,0.26

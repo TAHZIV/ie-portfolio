@@ -1,0 +1,9 @@
+part,units_per_server,annual_failure_rate,unit_cost,lead_time_weeks
+GPU module,8,0.025,25000,6
+NVLink switch tray,1,0.015,8000,8
+Power supply,4,0.015,600,3
+Fan module,6,0.02,120,2
+400G network card,4,0.01,1200,4
+NVMe SSD,2,0.012,400,2
+Memory DIMM,32,0.003,250,2
+Coolant pump,1,0.03,900,4

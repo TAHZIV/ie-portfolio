@@ -1,0 +1,2497 @@
+week,site,part,servers,new_servers,failures
+0,DC-North,GPU module,3000,0,7
+0,DC-Central,GPU module,2000,0,4
+0,DC-South,GPU module,1200,0,5
+0,DC-North,NVLink switch tray,3000,0,0
+0,DC-Central,NVLink switch tray,2000,0,0
+0,DC-South,NVLink switch tray,1200,0,1
+0,DC-North,Power supply,3000,0,5
+0,DC-Central,Power supply,2000,0,3
+0,DC-South,Power supply,1200,0,2
+0,DC-North,Fan module,3000,0,5
+0,DC-Central,Fan module,2000,0,4
+0,DC-South,Fan module,1200,0,2
+0,DC-North,400G network card,3000,0,3
+0,DC-Central,400G network card,2000,0,0
+0,DC-South,400G network card,1200,0,2
+0,DC-North,NVMe SSD,3000,0,0
+0,DC-Central,NVMe SSD,2000,0,0
+0,DC-South,NVMe SSD,1200,0,1
+0,DC-North,Memory DIMM,3000,0,3
+0,DC-Central,Memory DIMM,2000,0,0
+0,DC-South,Memory DIMM,1200,0,2
+0,DC-North,Coolant pump,3000,0,1
+0,DC-Central,Coolant pump,2000,0,0
+0,DC-South,Coolant pump,1200,0,2
+1,DC-North,GPU module,3000,0,15
+1,DC-Central,GPU module,2000,0,3
+1,DC-South,GPU module,1200,0,4
+1,DC-North,NVLink switch tray,3000,0,2
+1,DC-Central,NVLink switch tray,2000,0,0
+1,DC-South,NVLink switch tray,1200,0,0
+1,DC-North,Power supply,3000,0,1
+1,DC-Central,Power supply,2000,0,0
+1,DC-South,Power supply,1200,0,1
+1,DC-North,Fan module,3000,0,10
+1,DC-Central,Fan module,2000,0,4
+1,DC-South,Fan module,1200,0,2
+1,DC-North,400G network card,3000,0,1
+1,DC-Central,400G network card,2000,0,0
+1,DC-South,400G network card,1200,0,2
+1,DC-North,NVMe SSD,3000,0,1
+1,DC-Central,NVMe SSD,2000,0,1
+1,DC-South,NVMe SSD,1200,0,0
+1,DC-North,Memory DIMM,3000,0,5
+1,DC-Central,Memory DIMM,2000,0,2
+1,DC-South,Memory DIMM,1200,0,1
+1,DC-North,Coolant pump,3000,0,0
+1,DC-Central,Coolant pump,2000,0,4
+1,DC-South,Coolant pump,1200,0,2
+2,DC-North,GPU module,3000,0,11
+2,DC-Central,GPU module,2000,0,10
+2,DC-South,GPU module,1200,0,6
+2,DC-North,NVLink switch tray,3000,0,1
+2,DC-Central,NVLink switch tray,2000,0,0
+2,DC-South,NVLink switch tray,1200,0,0
+2,DC-North,Power supply,3000,0,3
+2,DC-Central,Power supply,2000,0,2
+2,DC-South,Power supply,1200,0,0
+2,DC-North,Fan module,3000,0,10
+2,DC-Central,Fan module,2000,0,7
+2,DC-South,Fan module,1200,0,6
+2,DC-North,400G network card,3000,0,2
+2,DC-Central,400G network card,2000,0,2
+2,DC-South,400G network card,1200,0,1
+2,DC-North,NVMe SSD,3000,0,2
+2,DC-Central,NVMe SSD,2000,0,1
+2,DC-South,NVMe SSD,1200,0,0
+2,DC-North,Memory DIMM,3000,0,2
+2,DC-Central,Memory DIMM,2000,0,3
+2,DC-South,Memory DIMM,1200,0,2
+2,DC-North,Coolant pump,3000,0,1
+2,DC-Central,Coolant pump,2000,0,2
+2,DC-South,Coolant pump,1200,0,0
+3,DC-North,GPU module,3000,0,11
+3,DC-Central,GPU module,2000,0,6
+3,DC-South,GPU module,1200,0,2
+3,DC-North,NVLink switch tray,3000,0,2
+3,DC-Central,NVLink switch tray,2000,0,0
+3,DC-South,NVLink switch tray,1200,0,0
+3,DC-North,Power supply,3000,0,7
+3,DC-Central,Power supply,2000,0,1
+3,DC-South,Power supply,1200,0,0
+3,DC-North,Fan module,3000,0,11
+3,DC-Central,Fan module,2000,0,7
+3,DC-South,Fan module,1200,0,3
+3,DC-North,400G network card,3000,0,1
+3,DC-Central,400G network card,2000,0,2
+3,DC-South,400G network card,1200,0,0
+3,DC-North,NVMe SSD,3000,0,1
+3,DC-Central,NVMe SSD,2000,0,4
+3,DC-South,NVMe SSD,1200,0,0
+3,DC-North,Memory DIMM,3000,0,3
+3,DC-Central,Memory DIMM,2000,0,2
+3,DC-South,Memory DIMM,1200,0,3
+3,DC-North,Coolant pump,3000,0,1
+3,DC-Central,Coolant pump,2000,0,0
+3,DC-South,Coolant pump,1200,0,1
+4,DC-North,GPU module,3000,0,16
+4,DC-Central,GPU module,2000,0,2
+4,DC-South,GPU module,1200,0,2
+4,DC-North,NVLink switch tray,3000,0,0
+4,DC-Central,NVLink switch tray,2000,0,0
+4,DC-South,NVLink switch tray,1200,0,0
+4,DC-North,Power supply,3000,0,4
+4,DC-Central,Power supply,2000,0,0
+4,DC-South,Power supply,1200,0,1
+4,DC-North,Fan module,3000,0,8
+4,DC-Central,Fan module,2000,0,7
+4,DC-South,Fan module,1200,0,2
+4,DC-North,400G network card,3000,0,3
+4,DC-Central,400G network card,2000,0,1
+4,DC-South,400G network card,1200,0,0
+4,DC-North,NVMe SSD,3000,0,2
+4,DC-Central,NVMe SSD,2000,0,0
+4,DC-South,NVMe SSD,1200,0,1
+4,DC-North,Memory DIMM,3000,0,2
+4,DC-Central,Memory DIMM,2000,0,3
+4,DC-South,Memory DIMM,1200,0,2
+4,DC-North,Coolant pump,3000,0,1
+4,DC-Central,Coolant pump,2000,0,1
+4,DC-South,Coolant pump,1200,0,0
+5,DC-North,GPU module,3000,0,17
+5,DC-Central,GPU module,2000,0,9
+5,DC-South,GPU module,1200,0,8
+5,DC-North,NVLink switch tray,3000,0,1
+5,DC-Central,NVLink switch tray,2000,0,0
+5,DC-South,NVLink switch tray,1200,0,0
+5,DC-North,Power supply,3000,0,7
+5,DC-Central,Power supply,2000,0,1
+5,DC-South,Power supply,1200,0,1
+5,DC-North,Fan module,3000,0,9
+5,DC-Central,Fan module,2000,0,6
+5,DC-South,Fan module,1200,0,4
+5,DC-North,400G network card,3000,0,2
+5,DC-Central,400G network card,2000,0,3
+5,DC-South,400G network card,1200,0,3
+5,DC-North,NVMe SSD,3000,0,2
+5,DC-Central,NVMe SSD,2000,0,0
+5,DC-South,NVMe SSD,1200,0,0
+5,DC-North,Memory DIMM,3000,0,9
+5,DC-Central,Memory DIMM,2000,0,2
+5,DC-South,Memory DIMM,1200,0,1
+5,DC-North,Coolant pump,3000,0,3
+5,DC-Central,Coolant pump,2000,0,2
+5,DC-South,Coolant pump,1200,0,1
+6,DC-North,GPU module,3000,0,9
+6,DC-Central,GPU module,2000,0,6
+6,DC-South,GPU module,1200,0,0
+6,DC-North,NVLink switch tray,3000,0,0
+6,DC-Central,NVLink switch tray,2000,0,1
+6,DC-South,NVLink switch tray,1200,0,1
+6,DC-North,Power supply,3000,0,3
+6,DC-Central,Power supply,2000,0,3
+6,DC-South,Power supply,1200,0,0
+6,DC-North,Fan module,3000,0,11
+6,DC-Central,Fan module,2000,0,5
+6,DC-South,Fan module,1200,0,3
+6,DC-North,400G network card,3000,0,4
+6,DC-Central,400G network card,2000,0,4
+6,DC-South,400G network card,1200,0,0
+6,DC-North,NVMe SSD,3000,0,3
+6,DC-Central,NVMe SSD,2000,0,0
+6,DC-South,NVMe SSD,1200,0,0
+6,DC-North,Memory DIMM,3000,0,6
+6,DC-Central,Memory DIMM,2000,0,3
+6,DC-South,Memory DIMM,1200,0,3
+6,DC-North,Coolant pump,3000,0,2
+6,DC-Central,Coolant pump,2000,0,6
+6,DC-South,Coolant pump,1200,0,0
+7,DC-North,GPU module,3000,0,16
+7,DC-Central,GPU module,2000,0,3
+7,DC-South,GPU module,1200,0,9
+7,DC-North,NVLink switch tray,3000,0,0
+7,DC-Central,NVLink switch tray,2000,0,1
+7,DC-South,NVLink switch tray,1200,0,1
+7,DC-North,Power supply,3000,0,0
+7,DC-Central,Power supply,2000,0,2
+7,DC-South,Power supply,1200,0,1
+7,DC-North,Fan module,3000,0,7
+7,DC-Central,Fan module,2000,0,2
+7,DC-South,Fan module,1200,0,1
+7,DC-North,400G network card,3000,0,2
+7,DC-Central,400G network card,2000,0,1
+7,DC-South,400G network card,1200,0,0
+7,DC-North,NVMe SSD,3000,0,1
+7,DC-Central,NVMe SSD,2000,0,2
+7,DC-South,NVMe SSD,1200,0,0
+7,DC-North,Memory DIMM,3000,0,1
+7,DC-Central,Memory DIMM,2000,0,3
+7,DC-South,Memory DIMM,1200,0,2
+7,DC-North,Coolant pump,3000,0,2
+7,DC-Central,Coolant pump,2000,0,0
+7,DC-South,Coolant pump,1200,0,1
+8,DC-North,GPU module,3000,0,12
+8,DC-Central,GPU module,2000,0,6
+8,DC-South,GPU module,1200,0,5
+8,DC-North,NVLink switch tray,3000,0,2
+8,DC-Central,NVLink switch tray,2000,0,1
+8,DC-South,NVLink switch tray,1200,0,0
+8,DC-North,Power supply,3000,0,2
+8,DC-Central,Power supply,2000,0,3
+8,DC-South,Power supply,1200,0,2
+8,DC-North,Fan module,3000,0,8
+8,DC-Central,Fan module,2000,0,6
+8,DC-South,Fan module,1200,0,2
+8,DC-North,400G network card,3000,0,0
+8,DC-Central,400G network card,2000,0,2
+8,DC-South,400G network card,1200,0,1
+8,DC-North,NVMe SSD,3000,0,1
+8,DC-Central,NVMe SSD,2000,0,0
+8,DC-South,NVMe SSD,1200,0,0
+8,DC-North,Memory DIMM,3000,0,8
+8,DC-Central,Memory DIMM,2000,0,8
+8,DC-South,Memory DIMM,1200,0,2
+8,DC-North,Coolant pump,3000,0,2
+8,DC-Central,Coolant pump,2000,0,1
+8,DC-South,Coolant pump,1200,0,1
+9,DC-North,GPU module,3000,0,14
+9,DC-Central,GPU module,2000,0,10
+9,DC-South,GPU module,1200,0,1
+9,DC-North,NVLink switch tray,3000,0,0
+9,DC-Central,NVLink switch tray,2000,0,0
+9,DC-South,NVLink switch tray,1200,0,0
+9,DC-North,Power supply,3000,0,3
+9,DC-Central,Power supply,2000,0,1
+9,DC-South,Power supply,1200,0,1
+9,DC-North,Fan module,3000,0,4
+9,DC-Central,Fan module,2000,0,4
+9,DC-South,Fan module,1200,0,3
+9,DC-North,400G network card,3000,0,3
+9,DC-Central,400G network card,2000,0,2
+9,DC-South,400G network card,1200,0,2
+9,DC-North,NVMe SSD,3000,0,1
+9,DC-Central,NVMe SSD,2000,0,1
+9,DC-South,NVMe SSD,1200,0,0
+9,DC-North,Memory DIMM,3000,0,5
+9,DC-Central,Memory DIMM,2000,0,4
+9,DC-South,Memory DIMM,1200,0,1
+9,DC-North,Coolant pump,3000,0,1
+9,DC-Central,Coolant pump,2000,0,0
+9,DC-South,Coolant pump,1200,0,0
+10,DC-North,GPU module,3000,0,11
+10,DC-Central,GPU module,2000,0,9
+10,DC-South,GPU module,1200,0,3
+10,DC-North,NVLink switch tray,3000,0,0
+10,DC-Central,NVLink switch tray,2000,0,1
+10,DC-South,NVLink switch tray,1200,0,0
+10,DC-North,Power supply,3000,0,2
+10,DC-Central,Power supply,2000,0,3
+10,DC-South,Power supply,1200,0,2
+10,DC-North,Fan module,3000,0,6
+10,DC-Central,Fan module,2000,0,6
+10,DC-South,Fan module,1200,0,4
+10,DC-North,400G network card,3000,0,0
+10,DC-Central,400G network card,2000,0,2
+10,DC-South,400G network card,1200,0,1
+10,DC-North,NVMe SSD,3000,0,1
+10,DC-Central,NVMe SSD,2000,0,1
+10,DC-South,NVMe SSD,1200,0,0
+10,DC-North,Memory DIMM,3000,0,11
+10,DC-Central,Memory DIMM,2000,0,8
+10,DC-South,Memory DIMM,1200,0,4
+10,DC-North,Coolant pump,3000,0,0
+10,DC-Central,Coolant pump,2000,0,0
+10,DC-South,Coolant pump,1200,0,2
+11,DC-North,GPU module,3000,0,9
+11,DC-Central,GPU module,2000,0,3
+11,DC-South,GPU module,1200,0,3
+11,DC-North,NVLink switch tray,3000,0,0
+11,DC-Central,NVLink switch tray,2000,0,0
+11,DC-South,NVLink switch tray,1200,0,0
+11,DC-North,Power supply,3000,0,6
+11,DC-Central,Power supply,2000,0,3
+11,DC-South,Power supply,1200,0,1
+11,DC-North,Fan module,3000,0,7
+11,DC-Central,Fan module,2000,0,4
+11,DC-South,Fan module,1200,0,3
+11,DC-North,400G network card,3000,0,3
+11,DC-Central,400G network card,2000,0,1
+11,DC-South,400G network card,1200,0,2
+11,DC-North,NVMe SSD,3000,0,1
+11,DC-Central,NVMe SSD,2000,0,1
+11,DC-South,NVMe SSD,1200,0,2
+11,DC-North,Memory DIMM,3000,0,10
+11,DC-Central,Memory DIMM,2000,0,7
+11,DC-South,Memory DIMM,1200,0,2
+11,DC-North,Coolant pump,3000,0,0
+11,DC-Central,Coolant pump,2000,0,1
+11,DC-South,Coolant pump,1200,0,0
+12,DC-North,GPU module,3000,0,8
+12,DC-Central,GPU module,2000,0,10
+12,DC-South,GPU module,1200,0,3
+12,DC-North,NVLink switch tray,3000,0,3
+12,DC-Central,NVLink switch tray,2000,0,1
+12,DC-South,NVLink switch tray,1200,0,0
+12,DC-North,Power supply,3000,0,4
+12,DC-Central,Power supply,2000,0,3
+12,DC-South,Power supply,1200,0,1
+12,DC-North,Fan module,3000,0,9
+12,DC-Central,Fan module,2000,0,4
+12,DC-South,Fan module,1200,0,2
+12,DC-North,400G network card,3000,0,2
+12,DC-Central,400G network card,2000,0,2
+12,DC-South,400G network card,1200,0,0
+12,DC-North,NVMe SSD,3000,0,2
+12,DC-Central,NVMe SSD,2000,0,2
+12,DC-South,NVMe SSD,1200,0,1
+12,DC-North,Memory DIMM,3000,0,4
+12,DC-Central,Memory DIMM,2000,0,3
+12,DC-South,Memory DIMM,1200,0,4
+12,DC-North,Coolant pump,3000,0,2
+12,DC-Central,Coolant pump,2000,0,1
+12,DC-South,Coolant pump,1200,0,0
+13,DC-North,GPU module,3000,0,13
+13,DC-Central,GPU module,2000,0,3
+13,DC-South,GPU module,1200,0,1
+13,DC-North,NVLink switch tray,3000,0,1
+13,DC-Central,NVLink switch tray,2000,0,1
+13,DC-South,NVLink switch tray,1200,0,0
+13,DC-North,Power supply,3000,0,1
+13,DC-Central,Power supply,2000,0,2
+13,DC-South,Power supply,1200,0,1
+13,DC-North,Fan module,3000,0,7
+13,DC-Central,Fan module,2000,0,4
+13,DC-South,Fan module,1200,0,6
+13,DC-North,400G network card,3000,0,4
+13,DC-Central,400G network card,2000,0,0
+13,DC-South,400G network card,1200,0,1
+13,DC-North,NVMe SSD,3000,0,3
+13,DC-Central,NVMe SSD,2000,0,3
+13,DC-South,NVMe SSD,1200,0,0
+13,DC-North,Memory DIMM,3000,0,4
+13,DC-Central,Memory DIMM,2000,0,1
+13,DC-South,Memory DIMM,1200,0,6
+13,DC-North,Coolant pump,3000,0,4
+13,DC-Central,Coolant pump,2000,0,1
+13,DC-South,Coolant pump,1200,0,0
+14,DC-North,GPU module,3800,800,25
+14,DC-Central,GPU module,2000,0,8
+14,DC-South,GPU module,1200,0,8
+14,DC-North,NVLink switch tray,3800,800,2
+14,DC-Central,NVLink switch tray,2000,0,0
+14,DC-South,NVLink switch tray,1200,0,0
+14,DC-North,Power supply,3800,800,6
+14,DC-Central,Power supply,2000,0,3
+14,DC-South,Power supply,1200,0,0
+14,DC-North,Fan module,3800,800,17
+14,DC-Central,Fan module,2000,0,3
+14,DC-South,Fan module,1200,0,2
+14,DC-North,400G network card,3800,800,4
+14,DC-Central,400G network card,2000,0,1
+14,DC-South,400G network card,1200,0,2
+14,DC-North,NVMe SSD,3800,800,2
+14,DC-Central,NVMe SSD,2000,0,2
+14,DC-South,NVMe SSD,1200,0,0
+14,DC-North,Memory DIMM,3800,800,8
+14,DC-Central,Memory DIMM,2000,0,5
+14,DC-South,Memory DIMM,1200,0,3
+14,DC-North,Coolant pump,3800,800,4
+14,DC-Central,Coolant pump,2000,0,3
+14,DC-South,Coolant pump,1200,0,0
+15,DC-North,GPU module,3800,800,20
+15,DC-Central,GPU module,2000,0,13
+15,DC-South,GPU module,1200,0,2
+15,DC-North,NVLink switch tray,3800,800,5
+15,DC-Central,NVLink switch tray,2000,0,0
+15,DC-South,NVLink switch tray,1200,0,0
+15,DC-North,Power supply,3800,800,5
+15,DC-Central,Power supply,2000,0,2
+15,DC-South,Power supply,1200,0,1
+15,DC-North,Fan module,3800,800,12
+15,DC-Central,Fan module,2000,0,3
+15,DC-South,Fan module,1200,0,3
+15,DC-North,400G network card,3800,800,4
+15,DC-Central,400G network card,2000,0,1
+15,DC-South,400G network card,1200,0,1
+15,DC-North,NVMe SSD,3800,800,0
+15,DC-Central,NVMe SSD,2000,0,1
+15,DC-South,NVMe SSD,1200,0,1
+15,DC-North,Memory DIMM,3800,800,9
+15,DC-Central,Memory DIMM,2000,0,3
+15,DC-South,Memory DIMM,1200,0,0
+15,DC-North,Coolant pump,3800,800,4
+15,DC-Central,Coolant pump,2000,0,0
+15,DC-South,Coolant pump,1200,0,0
+16,DC-North,GPU module,3800,800,21
+16,DC-Central,GPU module,2000,0,6
+16,DC-South,GPU module,1200,0,4
+16,DC-North,NVLink switch tray,3800,800,3
+16,DC-Central,NVLink switch tray,2000,0,0
+16,DC-South,NVLink switch tray,1200,0,0
+16,DC-North,Power supply,3800,800,10
+16,DC-Central,Power supply,2000,0,1
+16,DC-South,Power supply,1200,0,0
+16,DC-North,Fan module,3800,800,10
+16,DC-Central,Fan module,2000,0,7
+16,DC-South,Fan module,1200,0,4
+16,DC-North,400G network card,3800,800,7
+16,DC-Central,400G network card,2000,0,1
+16,DC-South,400G network card,1200,0,0
+16,DC-North,NVMe SSD,3800,800,1
+16,DC-Central,NVMe SSD,2000,0,0
+16,DC-South,NVMe SSD,1200,0,0
+16,DC-North,Memory DIMM,3800,800,14
+16,DC-Central,Memory DIMM,2000,0,1
+16,DC-South,Memory DIMM,1200,0,1
+16,DC-North,Coolant pump,3800,800,2
+16,DC-Central,Coolant pump,2000,0,1
+16,DC-South,Coolant pump,1200,0,0
+17,DC-North,GPU module,3800,800,20
+17,DC-Central,GPU module,2000,0,4
+17,DC-South,GPU module,1200,0,3
+17,DC-North,NVLink switch tray,3800,800,3
+17,DC-Central,NVLink switch tray,2000,0,0
+17,DC-South,NVLink switch tray,1200,0,0
+17,DC-North,Power supply,3800,800,3
+17,DC-Central,Power supply,2000,0,0
+17,DC-South,Power supply,1200,0,0
+17,DC-North,Fan module,3800,800,10
+17,DC-Central,Fan module,2000,0,9
+17,DC-South,Fan module,1200,0,2
+17,DC-North,400G network card,3800,800,4
+17,DC-Central,400G network card,2000,0,3
+17,DC-South,400G network card,1200,0,3
+17,DC-North,NVMe SSD,3800,800,1
+17,DC-Central,NVMe SSD,2000,0,1
+17,DC-South,NVMe SSD,1200,0,0
+17,DC-North,Memory DIMM,3800,800,10
+17,DC-Central,Memory DIMM,2000,0,4
+17,DC-South,Memory DIMM,1200,0,5
+17,DC-North,Coolant pump,3800,800,4
+17,DC-Central,Coolant pump,2000,0,3
+17,DC-South,Coolant pump,1200,0,1
+18,DC-North,GPU module,3800,800,14
+18,DC-Central,GPU module,2000,0,7
+18,DC-South,GPU module,1200,0,7
+18,DC-North,NVLink switch tray,3800,800,0
+18,DC-Central,NVLink switch tray,2000,0,1
+18,DC-South,NVLink switch tray,1200,0,0
+18,DC-North,Power supply,3800,800,12
+18,DC-Central,Power supply,2000,0,3
+18,DC-South,Power supply,1200,0,1
+18,DC-North,Fan module,3800,800,14
+18,DC-Central,Fan module,2000,0,5
+18,DC-South,Fan module,1200,0,1
+18,DC-North,400G network card,3800,800,4
+18,DC-Central,400G network card,2000,0,5
+18,DC-South,400G network card,1200,0,1
+18,DC-North,NVMe SSD,3800,800,4
+18,DC-Central,NVMe SSD,2000,0,1
+18,DC-South,NVMe SSD,1200,0,0
+18,DC-North,Memory DIMM,3800,800,8
+18,DC-Central,Memory DIMM,2000,0,4
+18,DC-South,Memory DIMM,1200,0,2
+18,DC-North,Coolant pump,3800,800,3
+18,DC-Central,Coolant pump,2000,0,1
+18,DC-South,Coolant pump,1200,0,2
+19,DC-North,GPU module,3800,800,26
+19,DC-Central,GPU module,2000,0,3
+19,DC-South,GPU module,1200,0,3
+19,DC-North,NVLink switch tray,3800,800,1
+19,DC-Central,NVLink switch tray,2000,0,0
+19,DC-South,NVLink switch tray,1200,0,0
+19,DC-North,Power supply,3800,800,9
+19,DC-Central,Power supply,2000,0,0
+19,DC-South,Power supply,1200,0,0
+19,DC-North,Fan module,3800,800,10
+19,DC-Central,Fan module,2000,0,5
+19,DC-South,Fan module,1200,0,5
+19,DC-North,400G network card,3800,800,3
+19,DC-Central,400G network card,2000,0,0
+19,DC-South,400G network card,1200,0,1
+19,DC-North,NVMe SSD,3800,800,2
+19,DC-Central,NVMe SSD,2000,0,2
+19,DC-South,NVMe SSD,1200,0,2
+19,DC-North,Memory DIMM,3800,800,14
+19,DC-Central,Memory DIMM,2000,0,3
+19,DC-South,Memory DIMM,1200,0,1
+19,DC-North,Coolant pump,3800,800,2
+19,DC-Central,Coolant pump,2000,0,1
+19,DC-South,Coolant pump,1200,0,0
+20,DC-North,GPU module,3800,800,18
+20,DC-Central,GPU module,2000,0,8
+20,DC-South,GPU module,1200,0,1
+20,DC-North,NVLink switch tray,3800,800,0
+20,DC-Central,NVLink switch tray,2000,0,0
+20,DC-South,NVLink switch tray,1200,0,2
+20,DC-North,Power supply,3800,800,9
+20,DC-Central,Power supply,2000,0,1
+20,DC-South,Power supply,1200,0,2
+20,DC-North,Fan module,3800,800,15
+20,DC-Central,Fan module,2000,0,9
+20,DC-South,Fan module,1200,0,4
+20,DC-North,400G network card,3800,800,3
+20,DC-Central,400G network card,2000,0,0
+20,DC-South,400G network card,1200,0,1
+20,DC-North,NVMe SSD,3800,800,1
+20,DC-Central,NVMe SSD,2000,0,1
+20,DC-South,NVMe SSD,1200,0,0
+20,DC-North,Memory DIMM,3800,800,9
+20,DC-Central,Memory DIMM,2000,0,0
+20,DC-South,Memory DIMM,1200,0,5
+20,DC-North,Coolant pump,3800,800,0
+20,DC-Central,Coolant pump,2000,0,1
+20,DC-South,Coolant pump,1200,0,1
+21,DC-North,GPU module,3800,800,21
+21,DC-Central,GPU module,2000,0,7
+21,DC-South,GPU module,1200,0,10
+21,DC-North,NVLink switch tray,3800,800,1
+21,DC-Central,NVLink switch tray,2000,0,0
+21,DC-South,NVLink switch tray,1200,0,0
+21,DC-North,Power supply,3800,800,7
+21,DC-Central,Power supply,2000,0,4
+21,DC-South,Power supply,1200,0,0
+21,DC-North,Fan module,3800,800,8
+21,DC-Central,Fan module,2000,0,4
+21,DC-South,Fan module,1200,0,3
+21,DC-North,400G network card,3800,800,1
+21,DC-Central,400G network card,2000,0,1
+21,DC-South,400G network card,1200,0,1
+21,DC-North,NVMe SSD,3800,800,4
+21,DC-Central,NVMe SSD,2000,0,3
+21,DC-South,NVMe SSD,1200,0,1
+21,DC-North,Memory DIMM,3800,800,10
+21,DC-Central,Memory DIMM,2000,0,7
+21,DC-South,Memory DIMM,1200,0,1
+21,DC-North,Coolant pump,3800,800,2
+21,DC-Central,Coolant pump,2000,0,1
+21,DC-South,Coolant pump,1200,0,1
+22,DC-North,GPU module,3800,0,8
+22,DC-Central,GPU module,2000,0,6
+22,DC-South,GPU module,1200,0,7
+22,DC-North,NVLink switch tray,3800,0,1
+22,DC-Central,NVLink switch tray,2000,0,0
+22,DC-South,NVLink switch tray,1200,0,0
+22,DC-North,Power supply,3800,0,6
+22,DC-Central,Power supply,2000,0,1
+22,DC-South,Power supply,1200,0,0
+22,DC-North,Fan module,3800,0,7
+22,DC-Central,Fan module,2000,0,5
+22,DC-South,Fan module,1200,0,2
+22,DC-North,400G network card,3800,0,1
+22,DC-Central,400G network card,2000,0,0
+22,DC-South,400G network card,1200,0,3
+22,DC-North,NVMe SSD,3800,0,2
+22,DC-Central,NVMe SSD,2000,0,2
+22,DC-South,NVMe SSD,1200,0,1
+22,DC-North,Memory DIMM,3800,0,6
+22,DC-Central,Memory DIMM,2000,0,1
+22,DC-South,Memory DIMM,1200,0,5
+22,DC-North,Coolant pump,3800,0,2
+22,DC-Central,Coolant pump,2000,0,1
+22,DC-South,Coolant pump,1200,0,1
+23,DC-North,GPU module,3800,0,9
+23,DC-Central,GPU module,2000,0,5
+23,DC-South,GPU module,1200,0,4
+23,DC-North,NVLink switch tray,3800,0,1
+23,DC-Central,NVLink switch tray,2000,0,1
+23,DC-South,NVLink switch tray,1200,0,1
+23,DC-North,Power supply,3800,0,4
+23,DC-Central,Power supply,2000,0,1
+23,DC-South,Power supply,1200,0,3
+23,DC-North,Fan module,3800,0,6
+23,DC-Central,Fan module,2000,0,4
+23,DC-South,Fan module,1200,0,3
+23,DC-North,400G network card,3800,0,4
+23,DC-Central,400G network card,2000,0,1
+23,DC-South,400G network card,1200,0,0
+23,DC-North,NVMe SSD,3800,0,2
+23,DC-Central,NVMe SSD,2000,0,2
+23,DC-South,NVMe SSD,1200,0,0
+23,DC-North,Memory DIMM,3800,0,3
+23,DC-Central,Memory DIMM,2000,0,3
+23,DC-South,Memory DIMM,1200,0,0
+23,DC-North,Coolant pump,3800,0,2
+23,DC-Central,Coolant pump,2000,0,0
+23,DC-South,Coolant pump,1200,0,1
+24,DC-North,GPU module,3800,0,17
+24,DC-Central,GPU module,2000,0,8
+24,DC-South,GPU module,1200,0,2
+24,DC-North,NVLink switch tray,3800,0,0
+24,DC-Central,NVLink switch tray,2000,0,0
+24,DC-South,NVLink switch tray,1200,0,1
+24,DC-North,Power supply,3800,0,6
+24,DC-Central,Power supply,2000,0,3
+24,DC-South,Power supply,1200,0,1
+24,DC-North,Fan module,3800,0,8
+24,DC-Central,Fan module,2000,0,4
+24,DC-South,Fan module,1200,0,1
+24,DC-North,400G network card,3800,0,4
+24,DC-Central,400G network card,2000,0,1
+24,DC-South,400G network card,1200,0,1
+24,DC-North,NVMe SSD,3800,0,0
+24,DC-Central,NVMe SSD,2000,0,0
+24,DC-South,NVMe SSD,1200,0,0
+24,DC-North,Memory DIMM,3800,0,5
+24,DC-Central,Memory DIMM,2000,0,3
+24,DC-South,Memory DIMM,1200,0,2
+24,DC-North,Coolant pump,3800,0,1
+24,DC-Central,Coolant pump,2000,0,1
+24,DC-South,Coolant pump,1200,0,0
+25,DC-North,GPU module,3800,0,16
+25,DC-Central,GPU module,2000,0,8
+25,DC-South,GPU module,1200,0,3
+25,DC-North,NVLink switch tray,3800,0,1
+25,DC-Central,NVLink switch tray,2000,0,1
+25,DC-South,NVLink switch tray,1200,0,0
+25,DC-North,Power supply,3800,0,4
+25,DC-Central,Power supply,2000,0,6
+25,DC-South,Power supply,1200,0,1
+25,DC-North,Fan module,3800,0,12
+25,DC-Central,Fan module,2000,0,5
+25,DC-South,Fan module,1200,0,3
+25,DC-North,400G network card,3800,0,1
+25,DC-Central,400G network card,2000,0,1
+25,DC-South,400G network card,1200,0,2
+25,DC-North,NVMe SSD,3800,0,4
+25,DC-Central,NVMe SSD,2000,0,2
+25,DC-South,NVMe SSD,1200,0,0
+25,DC-North,Memory DIMM,3800,0,6
+25,DC-Central,Memory DIMM,2000,0,3
+25,DC-South,Memory DIMM,1200,0,2
+25,DC-North,Coolant pump,3800,0,3
+25,DC-Central,Coolant pump,2000,0,1
+25,DC-South,Coolant pump,1200,0,1
+26,DC-North,GPU module,3800,0,18
+26,DC-Central,GPU module,2000,0,8
+26,DC-South,GPU module,1200,0,5
+26,DC-North,NVLink switch tray,3800,0,1
+26,DC-Central,NVLink switch tray,2000,0,1
+26,DC-South,NVLink switch tray,1200,0,1
+26,DC-North,Power supply,3800,0,8
+26,DC-Central,Power supply,2000,0,2
+26,DC-South,Power supply,1200,0,2
+26,DC-North,Fan module,3800,0,12
+26,DC-Central,Fan module,2000,0,12
+26,DC-South,Fan module,1200,0,0
+26,DC-North,400G network card,3800,0,1
+26,DC-Central,400G network card,2000,0,3
+26,DC-South,400G network card,1200,0,0
+26,DC-North,NVMe SSD,3800,0,4
+26,DC-Central,NVMe SSD,2000,0,1
+26,DC-South,NVMe SSD,1200,0,0
+26,DC-North,Memory DIMM,3800,0,6
+26,DC-Central,Memory DIMM,2000,0,3
+26,DC-South,Memory DIMM,1200,0,2
+26,DC-North,Coolant pump,3800,0,4
+26,DC-Central,Coolant pump,2000,0,4
+26,DC-South,Coolant pump,1200,0,0
+27,DC-North,GPU module,3800,0,14
+27,DC-Central,GPU module,2000,0,11
+27,DC-South,GPU module,1200,0,1
+27,DC-North,NVLink switch tray,3800,0,1
+27,DC-Central,NVLink switch tray,2000,0,0
+27,DC-South,NVLink switch tray,1200,0,0
+27,DC-North,Power supply,3800,0,3
+27,DC-Central,Power supply,2000,0,3
+27,DC-South,Power supply,1200,0,0
+27,DC-North,Fan module,3800,0,9
+27,DC-Central,Fan module,2000,0,4
+27,DC-South,Fan module,1200,0,1
+27,DC-North,400G network card,3800,0,7
+27,DC-Central,400G network card,2000,0,0
+27,DC-South,400G network card,1200,0,0
+27,DC-North,NVMe SSD,3800,0,1
+27,DC-Central,NVMe SSD,2000,0,1
+27,DC-South,NVMe SSD,1200,0,0
+27,DC-North,Memory DIMM,3800,0,9
+27,DC-Central,Memory DIMM,2000,0,3
+27,DC-South,Memory DIMM,1200,0,6
+27,DC-North,Coolant pump,3800,0,5
+27,DC-Central,Coolant pump,2000,0,1
+27,DC-South,Coolant pump,1200,0,2
+28,DC-North,GPU module,3800,0,14
+28,DC-Central,GPU module,2000,0,9
+28,DC-South,GPU module,1200,0,3
+28,DC-North,NVLink switch tray,3800,0,0
+28,DC-Central,NVLink switch tray,2000,0,0
+28,DC-South,NVLink switch tray,1200,0,0
+28,DC-North,Power supply,3800,0,2
+28,DC-Central,Power supply,2000,0,1
+28,DC-South,Power supply,1200,0,0
+28,DC-North,Fan module,3800,0,11
+28,DC-Central,Fan module,2000,0,6
+28,DC-South,Fan module,1200,0,3
+28,DC-North,400G network card,3800,0,3
+28,DC-Central,400G network card,2000,0,3
+28,DC-South,400G network card,1200,0,0
+28,DC-North,NVMe SSD,3800,0,2
+28,DC-Central,NVMe SSD,2000,0,1
+28,DC-South,NVMe SSD,1200,0,1
+28,DC-North,Memory DIMM,3800,0,7
+28,DC-Central,Memory DIMM,2000,0,4
+28,DC-South,Memory DIMM,1200,0,1
+28,DC-North,Coolant pump,3800,0,1
+28,DC-Central,Coolant pump,2000,0,0
+28,DC-South,Coolant pump,1200,0,0
+29,DC-North,GPU module,3800,0,13
+29,DC-Central,GPU module,2000,0,2
+29,DC-South,GPU module,1200,0,1
+29,DC-North,NVLink switch tray,3800,0,2
+29,DC-Central,NVLink switch tray,2000,0,0
+29,DC-South,NVLink switch tray,1200,0,1
+29,DC-North,Power supply,3800,0,4
+29,DC-Central,Power supply,2000,0,2
+29,DC-South,Power supply,1200,0,2
+29,DC-North,Fan module,3800,0,6
+29,DC-Central,Fan module,2000,0,4
+29,DC-South,Fan module,1200,0,3
+29,DC-North,400G network card,3800,0,4
+29,DC-Central,400G network card,2000,0,2
+29,DC-South,400G network card,1200,0,0
+29,DC-North,NVMe SSD,3800,0,1
+29,DC-Central,NVMe SSD,2000,0,0
+29,DC-South,NVMe SSD,1200,0,0
+29,DC-North,Memory DIMM,3800,0,5
+29,DC-Central,Memory DIMM,2000,0,4
+29,DC-South,Memory DIMM,1200,0,0
+29,DC-North,Coolant pump,3800,0,3
+29,DC-Central,Coolant pump,2000,0,1
+29,DC-South,Coolant pump,1200,0,0
+30,DC-North,GPU module,3800,0,15
+30,DC-Central,GPU module,2000,0,10
+30,DC-South,GPU module,2200,1000,18
+30,DC-North,NVLink switch tray,3800,0,0
+30,DC-Central,NVLink switch tray,2000,0,0
+30,DC-South,NVLink switch tray,2200,1000,0
+30,DC-North,Power supply,3800,0,5
+30,DC-Central,Power supply,2000,0,3
+30,DC-South,Power supply,2200,1000,4
+30,DC-North,Fan module,3800,0,10
+30,DC-Central,Fan module,2000,0,3
+30,DC-South,Fan module,2200,1000,8
+30,DC-North,400G network card,3800,0,2
+30,DC-Central,400G network card,2000,0,0
+30,DC-South,400G network card,2200,1000,9
+30,DC-North,NVMe SSD,3800,0,2
+30,DC-Central,NVMe SSD,2000,0,1
+30,DC-South,NVMe SSD,2200,1000,0
+30,DC-North,Memory DIMM,3800,0,6
+30,DC-Central,Memory DIMM,2000,0,4
+30,DC-South,Memory DIMM,2200,1000,7
+30,DC-North,Coolant pump,3800,0,2
+30,DC-Central,Coolant pump,2000,0,3
+30,DC-South,Coolant pump,2200,1000,4
+31,DC-North,GPU module,3800,0,17
+31,DC-Central,GPU module,2000,0,7
+31,DC-South,GPU module,2200,1000,12
+31,DC-North,NVLink switch tray,3800,0,2
+31,DC-Central,NVLink switch tray,2000,0,1
+31,DC-South,NVLink switch tray,2200,1000,1
+31,DC-North,Power supply,3800,0,5
+31,DC-Central,Power supply,2000,0,0
+31,DC-South,Power supply,2200,1000,4
+31,DC-North,Fan module,3800,0,5
+31,DC-Central,Fan module,2000,0,6
+31,DC-South,Fan module,2200,1000,5
+31,DC-North,400G network card,3800,0,2
+31,DC-Central,400G network card,2000,0,2
+31,DC-South,400G network card,2200,1000,4
+31,DC-North,NVMe SSD,3800,0,5
+31,DC-Central,NVMe SSD,2000,0,1
+31,DC-South,NVMe SSD,2200,1000,0
+31,DC-North,Memory DIMM,3800,0,15
+31,DC-Central,Memory DIMM,2000,0,2
+31,DC-South,Memory DIMM,2200,1000,7
+31,DC-North,Coolant pump,3800,0,1
+31,DC-Central,Coolant pump,2000,0,0
+31,DC-South,Coolant pump,2200,1000,3
+32,DC-North,GPU module,3800,0,16
+32,DC-Central,GPU module,2000,0,9
+32,DC-South,GPU module,2200,1000,27
+32,DC-North,NVLink switch tray,3800,0,2
+32,DC-Central,NVLink switch tray,2000,0,1
+32,DC-South,NVLink switch tray,2200,1000,1
+32,DC-North,Power supply,3800,0,6
+32,DC-Central,Power supply,2000,0,1
+32,DC-South,Power supply,2200,1000,3
+32,DC-North,Fan module,3800,0,10
+32,DC-Central,Fan module,2000,0,7
+32,DC-South,Fan module,2200,1000,12
+32,DC-North,400G network card,3800,0,7
+32,DC-Central,400G network card,2000,0,1
+32,DC-South,400G network card,2200,1000,1
+32,DC-North,NVMe SSD,3800,0,0
+32,DC-Central,NVMe SSD,2000,0,0
+32,DC-South,NVMe SSD,2200,1000,1
+32,DC-North,Memory DIMM,3800,0,9
+32,DC-Central,Memory DIMM,2000,0,1
+32,DC-South,Memory DIMM,2200,1000,8
+32,DC-North,Coolant pump,3800,0,2
+32,DC-Central,Coolant pump,2000,0,0
+32,DC-South,Coolant pump,2200,1000,1
+33,DC-North,GPU module,3800,0,17
+33,DC-Central,GPU module,2000,0,13
+33,DC-South,GPU module,2200,1000,13
+33,DC-North,NVLink switch tray,3800,0,0
+33,DC-Central,NVLink switch tray,2000,0,0
+33,DC-South,NVLink switch tray,2200,1000,1
+33,DC-North,Power supply,3800,0,7
+33,DC-Central,Power supply,2000,0,3
+33,DC-South,Power supply,2200,1000,9
+33,DC-North,Fan module,3800,0,8
+33,DC-Central,Fan module,2000,0,2
+33,DC-South,Fan module,2200,1000,13
+33,DC-North,400G network card,3800,0,1
+33,DC-Central,400G network card,2000,0,2
+33,DC-South,400G network card,2200,1000,4
+33,DC-North,NVMe SSD,3800,0,1
+33,DC-Central,NVMe SSD,2000,0,1
+33,DC-South,NVMe SSD,2200,1000,0
+33,DC-North,Memory DIMM,3800,0,11
+33,DC-Central,Memory DIMM,2000,0,3
+33,DC-South,Memory DIMM,2200,1000,6
+33,DC-North,Coolant pump,3800,0,1
+33,DC-Central,Coolant pump,2000,0,1
+33,DC-South,Coolant pump,2200,1000,4
+34,DC-North,GPU module,3800,0,16
+34,DC-Central,GPU module,2000,0,5
+34,DC-South,GPU module,2200,1000,11
+34,DC-North,NVLink switch tray,3800,0,1
+34,DC-Central,NVLink switch tray,2000,0,0
+34,DC-South,NVLink switch tray,2200,1000,3
+34,DC-North,Power supply,3800,0,2
+34,DC-Central,Power supply,2000,0,1
+34,DC-South,Power supply,2200,1000,6
+34,DC-North,Fan module,3800,0,7
+34,DC-Central,Fan module,2000,0,2
+34,DC-South,Fan module,2200,1000,8
+34,DC-North,400G network card,3800,0,5
+34,DC-Central,400G network card,2000,0,0
+34,DC-South,400G network card,2200,1000,0
+34,DC-North,NVMe SSD,3800,0,2
+34,DC-Central,NVMe SSD,2000,0,1
+34,DC-South,NVMe SSD,2200,1000,5
+34,DC-North,Memory DIMM,3800,0,6
+34,DC-Central,Memory DIMM,2000,0,5
+34,DC-South,Memory DIMM,2200,1000,16
+34,DC-North,Coolant pump,3800,0,2
+34,DC-Central,Coolant pump,2000,0,1
+34,DC-South,Coolant pump,2200,1000,1
+35,DC-North,GPU module,3800,0,10
+35,DC-Central,GPU module,2000,0,8
+35,DC-South,GPU module,2200,1000,16
+35,DC-North,NVLink switch tray,3800,0,1
+35,DC-Central,NVLink switch tray,2000,0,1
+35,DC-South,NVLink switch tray,2200,1000,0
+35,DC-North,Power supply,3800,0,6
+35,DC-Central,Power supply,2000,0,2
+35,DC-South,Power supply,2200,1000,2
+35,DC-North,Fan module,3800,0,9
+35,DC-Central,Fan module,2000,0,4
+35,DC-South,Fan module,2200,1000,7
+35,DC-North,400G network card,3800,0,2
+35,DC-Central,400G network card,2000,0,1
+35,DC-South,400G network card,2200,1000,2
+35,DC-North,NVMe SSD,3800,0,2
+35,DC-Central,NVMe SSD,2000,0,1
+35,DC-South,NVMe SSD,2200,1000,0
+35,DC-North,Memory DIMM,3800,0,5
+35,DC-Central,Memory DIMM,2000,0,3
+35,DC-South,Memory DIMM,2200,1000,5
+35,DC-North,Coolant pump,3800,0,2
+35,DC-Central,Coolant pump,2000,0,3
+35,DC-South,Coolant pump,2200,1000,2
+36,DC-North,GPU module,3800,0,10
+36,DC-Central,GPU module,2000,0,5
+36,DC-South,GPU module,2200,1000,15
+36,DC-North,NVLink switch tray,3800,0,2
+36,DC-Central,NVLink switch tray,2000,0,1
+36,DC-South,NVLink switch tray,2200,1000,2
+36,DC-North,Power supply,3800,0,5
+36,DC-Central,Power supply,2000,0,2
+36,DC-South,Power supply,2200,1000,4
+36,DC-North,Fan module,3800,0,5
+36,DC-Central,Fan module,2000,0,6
+36,DC-South,Fan module,2200,1000,7
+36,DC-North,400G network card,3800,0,2
+36,DC-Central,400G network card,2000,0,2
+36,DC-South,400G network card,2200,1000,1
+36,DC-North,NVMe SSD,3800,0,4
+36,DC-Central,NVMe SSD,2000,0,1
+36,DC-South,NVMe SSD,2200,1000,2
+36,DC-North,Memory DIMM,3800,0,6
+36,DC-Central,Memory DIMM,2000,0,6
+36,DC-South,Memory DIMM,2200,1000,3
+36,DC-North,Coolant pump,3800,0,3
+36,DC-Central,Coolant pump,2000,0,1
+36,DC-South,Coolant pump,2200,1000,1
+37,DC-North,GPU module,3800,0,10
+37,DC-Central,GPU module,2000,0,11
+37,DC-South,GPU module,2200,1000,14
+37,DC-North,NVLink switch tray,3800,0,0
+37,DC-Central,NVLink switch tray,2000,0,0
+37,DC-South,NVLink switch tray,2200,1000,2
+37,DC-North,Power supply,3800,0,6
+37,DC-Central,Power supply,2000,0,1
+37,DC-South,Power supply,2200,1000,4
+37,DC-North,Fan module,3800,0,14
+37,DC-Central,Fan module,2000,0,3
+37,DC-South,Fan module,2200,1000,13
+37,DC-North,400G network card,3800,0,2
+37,DC-Central,400G network card,2000,0,1
+37,DC-South,400G network card,2200,1000,4
+37,DC-North,NVMe SSD,3800,0,2
+37,DC-Central,NVMe SSD,2000,0,2
+37,DC-South,NVMe SSD,2200,1000,2
+37,DC-North,Memory DIMM,3800,0,6
+37,DC-Central,Memory DIMM,2000,0,2
+37,DC-South,Memory DIMM,2200,1000,11
+37,DC-North,Coolant pump,3800,0,2
+37,DC-Central,Coolant pump,2000,0,1
+37,DC-South,Coolant pump,2200,1000,4
+38,DC-North,GPU module,3800,0,10
+38,DC-Central,GPU module,2000,0,6
+38,DC-South,GPU module,2200,0,13
+38,DC-North,NVLink switch tray,3800,0,1
+38,DC-Central,NVLink switch tray,2000,0,1
+38,DC-South,NVLink switch tray,2200,0,0
+38,DC-North,Power supply,3800,0,4
+38,DC-Central,Power supply,2000,0,2
+38,DC-South,Power supply,2200,0,1
+38,DC-North,Fan module,3800,0,9
+38,DC-Central,Fan module,2000,0,2
+38,DC-South,Fan module,2200,0,6
+38,DC-North,400G network card,3800,0,2
+38,DC-Central,400G network card,2000,0,1
+38,DC-South,400G network card,2200,0,2
+38,DC-North,NVMe SSD,3800,0,4
+38,DC-Central,NVMe SSD,2000,0,2
+38,DC-South,NVMe SSD,2200,0,0
+38,DC-North,Memory DIMM,3800,0,11
+38,DC-Central,Memory DIMM,2000,0,1
+38,DC-South,Memory DIMM,2200,0,4
+38,DC-North,Coolant pump,3800,0,2
+38,DC-Central,Coolant pump,2000,0,0
+38,DC-South,Coolant pump,2200,0,3
+39,DC-North,GPU module,3800,0,23
+39,DC-Central,GPU module,2000,0,15
+39,DC-South,GPU module,2200,0,14
+39,DC-North,NVLink switch tray,3800,0,0
+39,DC-Central,NVLink switch tray,2000,0,0
+39,DC-South,NVLink switch tray,2200,0,1
+39,DC-North,Power supply,3800,0,4
+39,DC-Central,Power supply,2000,0,2
+39,DC-South,Power supply,2200,0,1
+39,DC-North,Fan module,3800,0,6
+39,DC-Central,Fan module,2000,0,5
+39,DC-South,Fan module,2200,0,6
+39,DC-North,400G network card,3800,0,2
+39,DC-Central,400G network card,2000,0,1
+39,DC-South,400G network card,2200,0,1
+39,DC-North,NVMe SSD,3800,0,1
+39,DC-Central,NVMe SSD,2000,0,1
+39,DC-South,NVMe SSD,2200,0,1
+39,DC-North,Memory DIMM,3800,0,4
+39,DC-Central,Memory DIMM,2000,0,6
+39,DC-South,Memory DIMM,2200,0,2
+39,DC-North,Coolant pump,3800,0,2
+39,DC-Central,Coolant pump,2000,0,3
+39,DC-South,Coolant pump,2200,0,0
+40,DC-North,GPU module,3800,0,10
+40,DC-Central,GPU module,2000,0,7
+40,DC-South,GPU module,2200,0,3
+40,DC-North,NVLink switch tray,3800,0,2
+40,DC-Central,NVLink switch tray,2000,0,1
+40,DC-South,NVLink switch tray,2200,0,1
+40,DC-North,Power supply,3800,0,3
+40,DC-Central,Power supply,2000,0,2
+40,DC-South,Power supply,2200,0,3
+40,DC-North,Fan module,3800,0,14
+40,DC-Central,Fan module,2000,0,5
+40,DC-South,Fan module,2200,0,6
+40,DC-North,400G network card,3800,0,3
+40,DC-Central,400G network card,2000,0,1
+40,DC-South,400G network card,2200,0,1
+40,DC-North,NVMe SSD,3800,0,0
+40,DC-Central,NVMe SSD,2000,0,0
+40,DC-South,NVMe SSD,2200,0,0
+40,DC-North,Memory DIMM,3800,0,5
+40,DC-Central,Memory DIMM,2000,0,5
+40,DC-South,Memory DIMM,2200,0,4
+40,DC-North,Coolant pump,3800,0,5
+40,DC-Central,Coolant pump,2000,0,1
+40,DC-South,Coolant pump,2200,0,0
+41,DC-North,GPU module,3800,0,18
+41,DC-Central,GPU module,2000,0,10
+41,DC-South,GPU module,2200,0,11
+41,DC-North,NVLink switch tray,3800,0,2
+41,DC-Central,NVLink switch tray,2000,0,1
+41,DC-South,NVLink switch tray,2200,0,0
+41,DC-North,Power supply,3800,0,6
+41,DC-Central,Power supply,2000,0,3
+41,DC-South,Power supply,2200,0,4
+41,DC-North,Fan module,3800,0,7
+41,DC-Central,Fan module,2000,0,5
+41,DC-South,Fan module,2200,0,5
+41,DC-North,400G network card,3800,0,2
+41,DC-Central,400G network card,2000,0,0
+41,DC-South,400G network card,2200,0,5
+41,DC-North,NVMe SSD,3800,0,2
+41,DC-Central,NVMe SSD,2000,0,0
+41,DC-South,NVMe SSD,2200,0,1
+41,DC-North,Memory DIMM,3800,0,7
+41,DC-Central,Memory DIMM,2000,0,6
+41,DC-South,Memory DIMM,2200,0,5
+41,DC-North,Coolant pump,3800,0,3
+41,DC-Central,Coolant pump,2000,0,2
+41,DC-South,Coolant pump,2200,0,0
+42,DC-North,GPU module,3800,0,15
+42,DC-Central,GPU module,2000,0,3
+42,DC-South,GPU module,2200,0,8
+42,DC-North,NVLink switch tray,3800,0,1
+42,DC-Central,NVLink switch tray,2000,0,0
+42,DC-South,NVLink switch tray,2200,0,0
+42,DC-North,Power supply,3800,0,3
+42,DC-Central,Power supply,2000,0,3
+42,DC-South,Power supply,2200,0,3
+42,DC-North,Fan module,3800,0,12
+42,DC-Central,Fan module,2000,0,4
+42,DC-South,Fan module,2200,0,6
+42,DC-North,400G network card,3800,0,2
+42,DC-Central,400G network card,2000,0,2
+42,DC-South,400G network card,2200,0,1
+42,DC-North,NVMe SSD,3800,0,1
+42,DC-Central,NVMe SSD,2000,0,1
+42,DC-South,NVMe SSD,2200,0,1
+42,DC-North,Memory DIMM,3800,0,2
+42,DC-Central,Memory DIMM,2000,0,7
+42,DC-South,Memory DIMM,2200,0,4
+42,DC-North,Coolant pump,3800,0,3
+42,DC-Central,Coolant pump,2000,0,2
+42,DC-South,Coolant pump,2200,0,1
+43,DC-North,GPU module,3800,0,17
+43,DC-Central,GPU module,2000,0,7
+43,DC-South,GPU module,2200,0,7
+43,DC-North,NVLink switch tray,3800,0,0
+43,DC-Central,NVLink switch tray,2000,0,0
+43,DC-South,NVLink switch tray,2200,0,0
+43,DC-North,Power supply,3800,0,4
+43,DC-Central,Power supply,2000,0,4
+43,DC-South,Power supply,2200,0,6
+43,DC-North,Fan module,3800,0,7
+43,DC-Central,Fan module,2000,0,8
+43,DC-South,Fan module,2200,0,4
+43,DC-North,400G network card,3800,0,0
+43,DC-Central,400G network card,2000,0,2
+43,DC-South,400G network card,2200,0,1
+43,DC-North,NVMe SSD,3800,0,1
+43,DC-Central,NVMe SSD,2000,0,1
+43,DC-South,NVMe SSD,2200,0,0
+43,DC-North,Memory DIMM,3800,0,12
+43,DC-Central,Memory DIMM,2000,0,3
+43,DC-South,Memory DIMM,2200,0,2
+43,DC-North,Coolant pump,3800,0,3
+43,DC-Central,Coolant pump,2000,0,2
+43,DC-South,Coolant pump,2200,0,3
+44,DC-North,GPU module,3800,0,17
+44,DC-Central,GPU module,2000,0,11
+44,DC-South,GPU module,2200,0,14
+44,DC-North,NVLink switch tray,3800,0,1
+44,DC-Central,NVLink switch tray,2000,0,0
+44,DC-South,NVLink switch tray,2200,0,0
+44,DC-North,Power supply,3800,0,5
+44,DC-Central,Power supply,2000,0,2
+44,DC-South,Power supply,2200,0,3
+44,DC-North,Fan module,3800,0,8
+44,DC-Central,Fan module,2000,0,4
+44,DC-South,Fan module,2200,0,6
+44,DC-North,400G network card,3800,0,8
+44,DC-Central,400G network card,2000,0,0
+44,DC-South,400G network card,2200,0,3
+44,DC-North,NVMe SSD,3800,0,2
+44,DC-Central,NVMe SSD,2000,0,0
+44,DC-South,NVMe SSD,2200,0,0
+44,DC-North,Memory DIMM,3800,0,5
+44,DC-Central,Memory DIMM,2000,0,5
+44,DC-South,Memory DIMM,2200,0,6
+44,DC-North,Coolant pump,3800,0,1
+44,DC-Central,Coolant pump,2000,0,0
+44,DC-South,Coolant pump,2200,0,0
+45,DC-North,GPU module,3800,0,17
+45,DC-Central,GPU module,2000,0,6
+45,DC-South,GPU module,2200,0,14
+45,DC-North,NVLink switch tray,3800,0,0
+45,DC-Central,NVLink switch tray,2000,0,0
+45,DC-South,NVLink switch tray,2200,0,0
+45,DC-North,Power supply,3800,0,3
+45,DC-Central,Power supply,2000,0,2
+45,DC-South,Power supply,2200,0,5
+45,DC-North,Fan module,3800,0,10
+45,DC-Central,Fan module,2000,0,9
+45,DC-South,Fan module,2200,0,5
+45,DC-North,400G network card,3800,0,7
+45,DC-Central,400G network card,2000,0,0
+45,DC-South,400G network card,2200,0,1
+45,DC-North,NVMe SSD,3800,0,2
+45,DC-Central,NVMe SSD,2000,0,4
+45,DC-South,NVMe SSD,2200,0,1
+45,DC-North,Memory DIMM,3800,0,10
+45,DC-Central,Memory DIMM,2000,0,2
+45,DC-South,Memory DIMM,2200,0,4
+45,DC-North,Coolant pump,3800,0,1
+45,DC-Central,Coolant pump,2000,0,0
+45,DC-South,Coolant pump,2200,0,1
+46,DC-North,GPU module,3800,0,10
+46,DC-Central,GPU module,2000,0,10
+46,DC-South,GPU module,2200,0,8
+46,DC-North,NVLink switch tray,3800,0,0
+46,DC-Central,NVLink switch tray,2000,0,1
+46,DC-South,NVLink switch tray,2200,0,1
+46,DC-North,Power supply,3800,0,3
+46,DC-Central,Power supply,2000,0,1
+46,DC-South,Power supply,2200,0,4
+46,DC-North,Fan module,3800,0,10
+46,DC-Central,Fan module,2000,0,3
+46,DC-South,Fan module,2200,0,7
+46,DC-North,400G network card,3800,0,4
+46,DC-Central,400G network card,2000,0,3
+46,DC-South,400G network card,2200,0,3
+46,DC-North,NVMe SSD,3800,0,2
+46,DC-Central,NVMe SSD,2000,0,1
+46,DC-South,NVMe SSD,2200,0,2
+46,DC-North,Memory DIMM,3800,0,3
+46,DC-Central,Memory DIMM,2000,0,2
+46,DC-South,Memory DIMM,2200,0,4
+46,DC-North,Coolant pump,3800,0,3
+46,DC-Central,Coolant pump,2000,0,1
+46,DC-South,Coolant pump,2200,0,0
+47,DC-North,GPU module,3800,0,17
+47,DC-Central,GPU module,2900,900,14
+47,DC-South,GPU module,2200,0,8
+47,DC-North,NVLink switch tray,3800,0,2
+47,DC-Central,NVLink switch tray,2900,900,3
+47,DC-South,NVLink switch tray,2200,0,0
+47,DC-North,Power supply,3800,0,5
+47,DC-Central,Power supply,2900,900,7
+47,DC-South,Power supply,2200,0,3
+47,DC-North,Fan module,3800,0,10
+47,DC-Central,Fan module,2900,900,9
+47,DC-South,Fan module,2200,0,2
+47,DC-North,400G network card,3800,0,1
+47,DC-Central,400G network card,2900,900,3
+47,DC-South,400G network card,2200,0,3
+47,DC-North,NVMe SSD,3800,0,1
+47,DC-Central,NVMe SSD,2900,900,2
+47,DC-South,NVMe SSD,2200,0,0
+47,DC-North,Memory DIMM,3800,0,7
+47,DC-Central,Memory DIMM,2900,900,8
+47,DC-South,Memory DIMM,2200,0,5
+47,DC-North,Coolant pump,3800,0,2
+47,DC-Central,Coolant pump,2900,900,3
+47,DC-South,Coolant pump,2200,0,2
+48,DC-North,GPU module,3800,0,14
+48,DC-Central,GPU module,2900,900,19
+48,DC-South,GPU module,2200,0,13
+48,DC-North,NVLink switch tray,3800,0,0
+48,DC-Central,NVLink switch tray,2900,900,1
+48,DC-South,NVLink switch tray,2200,0,1
+48,DC-North,Power supply,3800,0,3
+48,DC-Central,Power supply,2900,900,3
+48,DC-South,Power supply,2200,0,1
+48,DC-North,Fan module,3800,0,5
+48,DC-Central,Fan module,2900,900,17
+48,DC-South,Fan module,2200,0,4
+48,DC-North,400G network card,3800,0,3
+48,DC-Central,400G network card,2900,900,6
+48,DC-South,400G network card,2200,0,2
+48,DC-North,NVMe SSD,3800,0,3
+48,DC-Central,NVMe SSD,2900,900,2
+48,DC-South,NVMe SSD,2200,0,1
+48,DC-North,Memory DIMM,3800,0,14
+48,DC-Central,Memory DIMM,2900,900,14
+48,DC-South,Memory DIMM,2200,0,4
+48,DC-North,Coolant pump,3800,0,1
+48,DC-Central,Coolant pump,2900,900,0
+48,DC-South,Coolant pump,2200,0,3
+49,DC-North,GPU module,3800,0,16
+49,DC-Central,GPU module,2900,900,20
+49,DC-South,GPU module,2200,0,8
+49,DC-North,NVLink switch tray,3800,0,0
+49,DC-Central,NVLink switch tray,2900,900,2
+49,DC-South,NVLink switch tray,2200,0,0
+49,DC-North,Power supply,3800,0,8
+49,DC-Central,Power supply,2900,900,3
+49,DC-South,Power supply,2200,0,4
+49,DC-North,Fan module,3800,0,3
+49,DC-Central,Fan module,2900,900,7
+49,DC-South,Fan module,2200,0,3
+49,DC-North,400G network card,3800,0,0
+49,DC-Central,400G network card,2900,900,2
+49,DC-South,400G network card,2200,0,2
+49,DC-North,NVMe SSD,3800,0,1
+49,DC-Central,NVMe SSD,2900,900,2
+49,DC-South,NVMe SSD,2200,0,1
+49,DC-North,Memory DIMM,3800,0,8
+49,DC-Central,Memory DIMM,2900,900,4
+49,DC-South,Memory DIMM,2200,0,8
+49,DC-North,Coolant pump,3800,0,1
+49,DC-Central,Coolant pump,2900,900,2
+49,DC-South,Coolant pump,2200,0,0
+50,DC-North,GPU module,3800,0,13
+50,DC-Central,GPU module,2900,900,14
+50,DC-South,GPU module,2200,0,16
+50,DC-North,NVLink switch tray,3800,0,1
+50,DC-Central,NVLink switch tray,2900,900,2
+50,DC-South,NVLink switch tray,2200,0,0
+50,DC-North,Power supply,3800,0,7
+50,DC-Central,Power supply,2900,900,6
+50,DC-South,Power supply,2200,0,3
+50,DC-North,Fan module,3800,0,8
+50,DC-Central,Fan module,2900,900,8
+50,DC-South,Fan module,2200,0,3
+50,DC-North,400G network card,3800,0,4
+50,DC-Central,400G network card,2900,900,1
+50,DC-South,400G network card,2200,0,2
+50,DC-North,NVMe SSD,3800,0,4
+50,DC-Central,NVMe SSD,2900,900,2
+50,DC-South,NVMe SSD,2200,0,1
+50,DC-North,Memory DIMM,3800,0,13
+50,DC-Central,Memory DIMM,2900,900,4
+50,DC-South,Memory DIMM,2200,0,4
+50,DC-North,Coolant pump,3800,0,4
+50,DC-Central,Coolant pump,2900,900,3
+50,DC-South,Coolant pump,2200,0,3
+51,DC-North,GPU module,3800,0,16
+51,DC-Central,GPU module,2900,900,13
+51,DC-South,GPU module,2200,0,1
+51,DC-North,NVLink switch tray,3800,0,0
+51,DC-Central,NVLink switch tray,2900,900,1
+51,DC-South,NVLink switch tray,2200,0,0
+51,DC-North,Power supply,3800,0,3
+51,DC-Central,Power supply,2900,900,4
+51,DC-South,Power supply,2200,0,3
+51,DC-North,Fan module,3800,0,11
+51,DC-Central,Fan module,2900,900,11
+51,DC-South,Fan module,2200,0,7
+51,DC-North,400G network card,3800,0,2
+51,DC-Central,400G network card,2900,900,3
+51,DC-South,400G network card,2200,0,4
+51,DC-North,NVMe SSD,3800,0,1
+51,DC-Central,NVMe SSD,2900,900,6
+51,DC-South,NVMe SSD,2200,0,0
+51,DC-North,Memory DIMM,3800,0,7
+51,DC-Central,Memory DIMM,2900,900,11
+51,DC-South,Memory DIMM,2200,0,5
+51,DC-North,Coolant pump,3800,0,1
+51,DC-Central,Coolant pump,2900,900,2
+51,DC-South,Coolant pump,2200,0,1
+52,DC-North,GPU module,3800,0,17
+52,DC-Central,GPU module,2900,900,18
+52,DC-South,GPU module,2200,0,5
+52,DC-North,NVLink switch tray,3800,0,0
+52,DC-Central,NVLink switch tray,2900,900,0
+52,DC-South,NVLink switch tray,2200,0,2
+52,DC-North,Power supply,3800,0,8
+52,DC-Central,Power supply,2900,900,4
+52,DC-South,Power supply,2200,0,1
+52,DC-North,Fan module,3800,0,13
+52,DC-Central,Fan module,2900,900,19
+52,DC-South,Fan module,2200,0,3
+52,DC-North,400G network card,3800,0,6
+52,DC-Central,400G network card,2900,900,3
+52,DC-South,400G network card,2200,0,1
+52,DC-North,NVMe SSD,3800,0,1
+52,DC-Central,NVMe SSD,2900,900,2
+52,DC-South,NVMe SSD,2200,0,2
+52,DC-North,Memory DIMM,3800,0,11
+52,DC-Central,Memory DIMM,2900,900,11
+52,DC-South,Memory DIMM,2200,0,4
+52,DC-North,Coolant pump,3800,0,1
+52,DC-Central,Coolant pump,2900,900,2
+52,DC-South,Coolant pump,2200,0,2
+53,DC-North,GPU module,3800,0,15
+53,DC-Central,GPU module,2900,900,15
+53,DC-South,GPU module,2200,0,11
+53,DC-North,NVLink switch tray,3800,0,0
+53,DC-Central,NVLink switch tray,2900,900,1
+53,DC-South,NVLink switch tray,2200,0,0
+53,DC-North,Power supply,3800,0,2
+53,DC-Central,Power supply,2900,900,6
+53,DC-South,Power supply,2200,0,1
+53,DC-North,Fan module,3800,0,8
+53,DC-Central,Fan module,2900,900,5
+53,DC-South,Fan module,2200,0,10
+53,DC-North,400G network card,3800,0,2
+53,DC-Central,400G network card,2900,900,2
+53,DC-South,400G network card,2200,0,4
+53,DC-North,NVMe SSD,3800,0,3
+53,DC-Central,NVMe SSD,2900,900,5
+53,DC-South,NVMe SSD,2200,0,1
+53,DC-North,Memory DIMM,3800,0,7
+53,DC-Central,Memory DIMM,2900,900,9
+53,DC-South,Memory DIMM,2200,0,1
+53,DC-North,Coolant pump,3800,0,3
+53,DC-Central,Coolant pump,2900,900,6
+53,DC-South,Coolant pump,2200,0,3
+54,DC-North,GPU module,3800,0,21
+54,DC-Central,GPU module,2900,900,16
+54,DC-South,GPU module,2200,0,5
+54,DC-North,NVLink switch tray,3800,0,3
+54,DC-Central,NVLink switch tray,2900,900,2
+54,DC-South,NVLink switch tray,2200,0,2
+54,DC-North,Power supply,3800,0,4
+54,DC-Central,Power supply,2900,900,5
+54,DC-South,Power supply,2200,0,2
+54,DC-North,Fan module,3800,0,4
+54,DC-Central,Fan module,2900,900,11
+54,DC-South,Fan module,2200,0,5
+54,DC-North,400G network card,3800,0,1
+54,DC-Central,400G network card,2900,900,6
+54,DC-South,400G network card,2200,0,0
+54,DC-North,NVMe SSD,3800,0,2
+54,DC-Central,NVMe SSD,2900,900,3
+54,DC-South,NVMe SSD,2200,0,0
+54,DC-North,Memory DIMM,3800,0,4
+54,DC-Central,Memory DIMM,2900,900,10
+54,DC-South,Memory DIMM,2200,0,2
+54,DC-North,Coolant pump,3800,0,1
+54,DC-Central,Coolant pump,2900,900,2
+54,DC-South,Coolant pump,2200,0,1
+55,DC-North,GPU module,3800,0,11
+55,DC-Central,GPU module,2900,0,13
+55,DC-South,GPU module,2200,0,14
+55,DC-North,NVLink switch tray,3800,0,0
+55,DC-Central,NVLink switch tray,2900,0,0
+55,DC-South,NVLink switch tray,2200,0,0
+55,DC-North,Power supply,3800,0,7
+55,DC-Central,Power supply,2900,0,1
+55,DC-South,Power supply,2200,0,3
+55,DC-North,Fan module,3800,0,11
+55,DC-Central,Fan module,2900,0,7
+55,DC-South,Fan module,2200,0,6
+55,DC-North,400G network card,3800,0,4
+55,DC-Central,400G network card,2900,0,1
+55,DC-South,400G network card,2200,0,2
+55,DC-North,NVMe SSD,3800,0,5
+55,DC-Central,NVMe SSD,2900,0,2
+55,DC-South,NVMe SSD,2200,0,0
+55,DC-North,Memory DIMM,3800,0,11
+55,DC-Central,Memory DIMM,2900,0,4
+55,DC-South,Memory DIMM,2200,0,6
+55,DC-North,Coolant pump,3800,0,1
+55,DC-Central,Coolant pump,2900,0,7
+55,DC-South,Coolant pump,2200,0,1
+56,DC-North,GPU module,3800,0,18
+56,DC-Central,GPU module,2900,0,18
+56,DC-South,GPU module,2200,0,4
+56,DC-North,NVLink switch tray,3800,0,0
+56,DC-Central,NVLink switch tray,2900,0,0
+56,DC-South,NVLink switch tray,2200,0,0
+56,DC-North,Power supply,3800,0,4
+56,DC-Central,Power supply,2900,0,1
+56,DC-South,Power supply,2200,0,1
+56,DC-North,Fan module,3800,0,7
+56,DC-Central,Fan module,2900,0,7
+56,DC-South,Fan module,2200,0,6
+56,DC-North,400G network card,3800,0,2
+56,DC-Central,400G network card,2900,0,1
+56,DC-South,400G network card,2200,0,0
+56,DC-North,NVMe SSD,3800,0,1
+56,DC-Central,NVMe SSD,2900,0,4
+56,DC-South,NVMe SSD,2200,0,1
+56,DC-North,Memory DIMM,3800,0,7
+56,DC-Central,Memory DIMM,2900,0,6
+56,DC-South,Memory DIMM,2200,0,3
+56,DC-North,Coolant pump,3800,0,2
+56,DC-Central,Coolant pump,2900,0,3
+56,DC-South,Coolant pump,2200,0,1
+57,DC-North,GPU module,3800,0,18
+57,DC-Central,GPU module,2900,0,13
+57,DC-South,GPU module,2200,0,10
+57,DC-North,NVLink switch tray,3800,0,2
+57,DC-Central,NVLink switch tray,2900,0,1
+57,DC-South,NVLink switch tray,2200,0,1
+57,DC-North,Power supply,3800,0,0
+57,DC-Central,Power supply,2900,0,5
+57,DC-South,Power supply,2200,0,4
+57,DC-North,Fan module,3800,0,5
+57,DC-Central,Fan module,2900,0,4
+57,DC-South,Fan module,2200,0,2
+57,DC-North,400G network card,3800,0,3
+57,DC-Central,400G network card,2900,0,3
+57,DC-South,400G network card,2200,0,0
+57,DC-North,NVMe SSD,3800,0,2
+57,DC-Central,NVMe SSD,2900,0,1
+57,DC-South,NVMe SSD,2200,0,1
+57,DC-North,Memory DIMM,3800,0,10
+57,DC-Central,Memory DIMM,2900,0,8
+57,DC-South,Memory DIMM,2200,0,2
+57,DC-North,Coolant pump,3800,0,0
+57,DC-Central,Coolant pump,2900,0,3
+57,DC-South,Coolant pump,2200,0,1
+58,DC-North,GPU module,3800,0,14
+58,DC-Central,GPU module,2900,0,15
+58,DC-South,GPU module,2200,0,11
+58,DC-North,NVLink switch tray,3800,0,0
+58,DC-Central,NVLink switch tray,2900,0,0
+58,DC-South,NVLink switch tray,2200,0,1
+58,DC-North,Power supply,3800,0,4
+58,DC-Central,Power supply,2900,0,3
+58,DC-South,Power supply,2200,0,3
+58,DC-North,Fan module,3800,0,8
+58,DC-Central,Fan module,2900,0,4
+58,DC-South,Fan module,2200,0,8
+58,DC-North,400G network card,3800,0,0
+58,DC-Central,400G network card,2900,0,2
+58,DC-South,400G network card,2200,0,1
+58,DC-North,NVMe SSD,3800,0,1
+58,DC-Central,NVMe SSD,2900,0,3
+58,DC-South,NVMe SSD,2200,0,2
+58,DC-North,Memory DIMM,3800,0,7
+58,DC-Central,Memory DIMM,2900,0,2
+58,DC-South,Memory DIMM,2200,0,3
+58,DC-North,Coolant pump,3800,0,3
+58,DC-Central,Coolant pump,2900,0,3
+58,DC-South,Coolant pump,2200,0,1
+59,DC-North,GPU module,3800,0,10
+59,DC-Central,GPU module,2900,0,12
+59,DC-South,GPU module,2200,0,6
+59,DC-North,NVLink switch tray,3800,0,0
+59,DC-Central,NVLink switch tray,2900,0,2
+59,DC-South,NVLink switch tray,2200,0,0
+59,DC-North,Power supply,3800,0,2
+59,DC-Central,Power supply,2900,0,5
+59,DC-South,Power supply,2200,0,1
+59,DC-North,Fan module,3800,0,9
+59,DC-Central,Fan module,2900,0,6
+59,DC-South,Fan module,2200,0,4
+59,DC-North,400G network card,3800,0,1
+59,DC-Central,400G network card,2900,0,4
+59,DC-South,400G network card,2200,0,1
+59,DC-North,NVMe SSD,3800,0,3
+59,DC-Central,NVMe SSD,2900,0,2
+59,DC-South,NVMe SSD,2200,0,1
+59,DC-North,Memory DIMM,3800,0,8
+59,DC-Central,Memory DIMM,2900,0,1
+59,DC-South,Memory DIMM,2200,0,2
+59,DC-North,Coolant pump,3800,0,2
+59,DC-Central,Coolant pump,2900,0,0
+59,DC-South,Coolant pump,2200,0,2
+60,DC-North,GPU module,3800,0,8
+60,DC-Central,GPU module,2900,0,13
+60,DC-South,GPU module,2200,0,9
+60,DC-North,NVLink switch tray,3800,0,0
+60,DC-Central,NVLink switch tray,2900,0,1
+60,DC-South,NVLink switch tray,2200,0,0
+60,DC-North,Power supply,3800,0,4
+60,DC-Central,Power supply,2900,0,4
+60,DC-South,Power supply,2200,0,2
+60,DC-North,Fan module,3800,0,9
+60,DC-Central,Fan module,2900,0,5
+60,DC-South,Fan module,2200,0,5
+60,DC-North,400G network card,3800,0,1
+60,DC-Central,400G network card,2900,0,3
+60,DC-South,400G network card,2200,0,3
+60,DC-North,NVMe SSD,3800,0,0
+60,DC-Central,NVMe SSD,2900,0,0
+60,DC-South,NVMe SSD,2200,0,1
+60,DC-North,Memory DIMM,3800,0,3
+60,DC-Central,Memory DIMM,2900,0,6
+60,DC-South,Memory DIMM,2200,0,2
+60,DC-North,Coolant pump,3800,0,3
+60,DC-Central,Coolant pump,2900,0,1
+60,DC-South,Coolant pump,2200,0,0
+61,DC-North,GPU module,3800,0,16
+61,DC-Central,GPU module,2900,0,6
+61,DC-South,GPU module,2200,0,7
+61,DC-North,NVLink switch tray,3800,0,1
+61,DC-Central,NVLink switch tray,2900,0,0
+61,DC-South,NVLink switch tray,2200,0,0
+61,DC-North,Power supply,3800,0,2
+61,DC-Central,Power supply,2900,0,5
+61,DC-South,Power supply,2200,0,3
+61,DC-North,Fan module,3800,0,11
+61,DC-Central,Fan module,2900,0,4
+61,DC-South,Fan module,2200,0,6
+61,DC-North,400G network card,3800,0,5
+61,DC-Central,400G network card,2900,0,3
+61,DC-South,400G network card,2200,0,2
+61,DC-North,NVMe SSD,3800,0,1
+61,DC-Central,NVMe SSD,2900,0,3
+61,DC-South,NVMe SSD,2200,0,1
+61,DC-North,Memory DIMM,3800,0,12
+61,DC-Central,Memory DIMM,2900,0,2
+61,DC-South,Memory DIMM,2200,0,6
+61,DC-North,Coolant pump,3800,0,1
+61,DC-Central,Coolant pump,2900,0,1
+61,DC-South,Coolant pump,2200,0,1
+62,DC-North,GPU module,3800,0,11
+62,DC-Central,GPU module,2900,0,15
+62,DC-South,GPU module,2200,0,14
+62,DC-North,NVLink switch tray,3800,0,0
+62,DC-Central,NVLink switch tray,2900,0,2
+62,DC-South,NVLink switch tray,2200,0,0
+62,DC-North,Power supply,3800,0,2
+62,DC-Central,Power supply,2900,0,8
+62,DC-South,Power supply,2200,0,4
+62,DC-North,Fan module,3800,0,7
+62,DC-Central,Fan module,2900,0,10
+62,DC-South,Fan module,2200,0,4
+62,DC-North,400G network card,3800,0,3
+62,DC-Central,400G network card,2900,0,2
+62,DC-South,400G network card,2200,0,1
+62,DC-North,NVMe SSD,3800,0,4
+62,DC-Central,NVMe SSD,2900,0,3
+62,DC-South,NVMe SSD,2200,0,1
+62,DC-North,Memory DIMM,3800,0,5
+62,DC-Central,Memory DIMM,2900,0,4
+62,DC-South,Memory DIMM,2200,0,6
+62,DC-North,Coolant pump,3800,0,2
+62,DC-Central,Coolant pump,2900,0,2
+62,DC-South,Coolant pump,2200,0,1
+63,DC-North,GPU module,5000,1200,35
+63,DC-Central,GPU module,2900,0,13
+63,DC-South,GPU module,2200,0,10
+63,DC-North,NVLink switch tray,5000,1200,5
+63,DC-Central,NVLink switch tray,2900,0,0
+63,DC-South,NVLink switch tray,2200,0,1
+63,DC-North,Power supply,5000,1200,10
+63,DC-Central,Power supply,2900,0,3
+63,DC-South,Power supply,2200,0,3
+63,DC-North,Fan module,5000,1200,13
+63,DC-Central,Fan module,2900,0,5
+63,DC-South,Fan module,2200,0,5
+63,DC-North,400G network card,5000,1200,3
+63,DC-Central,400G network card,2900,0,3
+63,DC-South,400G network card,2200,0,1
+63,DC-North,NVMe SSD,5000,1200,4
+63,DC-Central,NVMe SSD,2900,0,1
+63,DC-South,NVMe SSD,2200,0,1
+63,DC-North,Memory DIMM,5000,1200,10
+63,DC-Central,Memory DIMM,2900,0,5
+63,DC-South,Memory DIMM,2200,0,4
+63,DC-North,Coolant pump,5000,1200,3
+63,DC-Central,Coolant pump,2900,0,1
+63,DC-South,Coolant pump,2200,0,1
+64,DC-North,GPU module,5000,1200,34
+64,DC-Central,GPU module,2900,0,13
+64,DC-South,GPU module,2200,0,12
+64,DC-North,NVLink switch tray,5000,1200,2
+64,DC-Central,NVLink switch tray,2900,0,0
+64,DC-South,NVLink switch tray,2200,0,0
+64,DC-North,Power supply,5000,1200,14
+64,DC-Central,Power supply,2900,0,0
+64,DC-South,Power supply,2200,0,4
+64,DC-North,Fan module,5000,1200,19
+64,DC-Central,Fan module,2900,0,12
+64,DC-South,Fan module,2200,0,9
+64,DC-North,400G network card,5000,1200,11
+64,DC-Central,400G network card,2900,0,3
+64,DC-South,400G network card,2200,0,3
+64,DC-North,NVMe SSD,5000,1200,3
+64,DC-Central,NVMe SSD,2900,0,0
+64,DC-South,NVMe SSD,2200,0,1
+64,DC-North,Memory DIMM,5000,1200,11
+64,DC-Central,Memory DIMM,2900,0,4
+64,DC-South,Memory DIMM,2200,0,7
+64,DC-North,Coolant pump,5000,1200,3
+64,DC-Central,Coolant pump,2900,0,0
+64,DC-South,Coolant pump,2200,0,0
+65,DC-North,GPU module,5000,1200,18
+65,DC-Central,GPU module,2900,0,13
+65,DC-South,GPU module,2200,0,5
+65,DC-North,NVLink switch tray,5000,1200,1
+65,DC-Central,NVLink switch tray,2900,0,2
+65,DC-South,NVLink switch tray,2200,0,1
+65,DC-North,Power supply,5000,1200,6
+65,DC-Central,Power supply,2900,0,2
+65,DC-South,Power supply,2200,0,2
+65,DC-North,Fan module,5000,1200,19
+65,DC-Central,Fan module,2900,0,4
+65,DC-South,Fan module,2200,0,3
+65,DC-North,400G network card,5000,1200,5
+65,DC-Central,400G network card,2900,0,2
+65,DC-South,400G network card,2200,0,1
+65,DC-North,NVMe SSD,5000,1200,3
+65,DC-Central,NVMe SSD,2900,0,1
+65,DC-South,NVMe SSD,2200,0,3
+65,DC-North,Memory DIMM,5000,1200,5
+65,DC-Central,Memory DIMM,2900,0,3
+65,DC-South,Memory DIMM,2200,0,0
+65,DC-North,Coolant pump,5000,1200,3
+65,DC-Central,Coolant pump,2900,0,0
+65,DC-South,Coolant pump,2200,0,4
+66,DC-North,GPU module,5000,1200,24
+66,DC-Central,GPU module,2900,0,18
+66,DC-South,GPU module,2200,0,13
+66,DC-North,NVLink switch tray,5000,1200,0
+66,DC-Central,NVLink switch tray,2900,0,1
+66,DC-South,NVLink switch tray,2200,0,3
+66,DC-North,Power supply,5000,1200,10
+66,DC-Central,Power supply,2900,0,4
+66,DC-South,Power supply,2200,0,3
+66,DC-North,Fan module,5000,1200,20
+66,DC-Central,Fan module,2900,0,4
+66,DC-South,Fan module,2200,0,6
+66,DC-North,400G network card,5000,1200,6
+66,DC-Central,400G network card,2900,0,0
+66,DC-South,400G network card,2200,0,0
+66,DC-North,NVMe SSD,5000,1200,4
+66,DC-Central,NVMe SSD,2900,0,3
+66,DC-South,NVMe SSD,2200,0,4
+66,DC-North,Memory DIMM,5000,1200,25
+66,DC-Central,Memory DIMM,2900,0,5
+66,DC-South,Memory DIMM,2200,0,5
+66,DC-North,Coolant pump,5000,1200,11
+66,DC-Central,Coolant pump,2900,0,2
+66,DC-South,Coolant pump,2200,0,2
+67,DC-North,GPU module,5000,1200,26
+67,DC-Central,GPU module,2900,0,11
+67,DC-South,GPU module,2200,0,12
+67,DC-North,NVLink switch tray,5000,1200,1
+67,DC-Central,NVLink switch tray,2900,0,1
+67,DC-South,NVLink switch tray,2200,0,2
+67,DC-North,Power supply,5000,1200,9
+67,DC-Central,Power supply,2900,0,3
+67,DC-South,Power supply,2200,0,3
+67,DC-North,Fan module,5000,1200,18
+67,DC-Central,Fan module,2900,0,9
+67,DC-South,Fan module,2200,0,2
+67,DC-North,400G network card,5000,1200,7
+67,DC-Central,400G network card,2900,0,5
+67,DC-South,400G network card,2200,0,5
+67,DC-North,NVMe SSD,5000,1200,0
+67,DC-Central,NVMe SSD,2900,0,0
+67,DC-South,NVMe SSD,2200,0,1
+67,DC-North,Memory DIMM,5000,1200,16
+67,DC-Central,Memory DIMM,2900,0,5
+67,DC-South,Memory DIMM,2200,0,4
+67,DC-North,Coolant pump,5000,1200,1
+67,DC-Central,Coolant pump,2900,0,1
+67,DC-South,Coolant pump,2200,0,4
+68,DC-North,GPU module,5000,1200,40
+68,DC-Central,GPU module,2900,0,5
+68,DC-South,GPU module,2200,0,8
+68,DC-North,NVLink switch tray,5000,1200,2
+68,DC-Central,NVLink switch tray,2900,0,0
+68,DC-South,NVLink switch tray,2200,0,1
+68,DC-North,Power supply,5000,1200,10
+68,DC-Central,Power supply,2900,0,4
+68,DC-South,Power supply,2200,0,4
+68,DC-North,Fan module,5000,1200,9
+68,DC-Central,Fan module,2900,0,12
+68,DC-South,Fan module,2200,0,4
+68,DC-North,400G network card,5000,1200,10
+68,DC-Central,400G network card,2900,0,1
+68,DC-South,400G network card,2200,0,0
+68,DC-North,NVMe SSD,5000,1200,4
+68,DC-Central,NVMe SSD,2900,0,2
+68,DC-South,NVMe SSD,2200,0,1
+68,DC-North,Memory DIMM,5000,1200,16
+68,DC-Central,Memory DIMM,2900,0,3
+68,DC-South,Memory DIMM,2200,0,5
+68,DC-North,Coolant pump,5000,1200,2
+68,DC-Central,Coolant pump,2900,0,4
+68,DC-South,Coolant pump,2200,0,1
+69,DC-North,GPU module,5000,1200,19
+69,DC-Central,GPU module,2900,0,7
+69,DC-South,GPU module,2200,0,6
+69,DC-North,NVLink switch tray,5000,1200,2
+69,DC-Central,NVLink switch tray,2900,0,1
+69,DC-South,NVLink switch tray,2200,0,0
+69,DC-North,Power supply,5000,1200,11
+69,DC-Central,Power supply,2900,0,3
+69,DC-South,Power supply,2200,0,1
+69,DC-North,Fan module,5000,1200,13
+69,DC-Central,Fan module,2900,0,6
+69,DC-South,Fan module,2200,0,3
+69,DC-North,400G network card,5000,1200,8
+69,DC-Central,400G network card,2900,0,1
+69,DC-South,400G network card,2200,0,2
+69,DC-North,NVMe SSD,5000,1200,1
+69,DC-Central,NVMe SSD,2900,0,2
+69,DC-South,NVMe SSD,2200,0,0
+69,DC-North,Memory DIMM,5000,1200,20
+69,DC-Central,Memory DIMM,2900,0,5
+69,DC-South,Memory DIMM,2200,0,4
+69,DC-North,Coolant pump,5000,1200,2
+69,DC-Central,Coolant pump,2900,0,1
+69,DC-South,Coolant pump,2200,0,1
+70,DC-North,GPU module,5000,1200,31
+70,DC-Central,GPU module,2900,0,18
+70,DC-South,GPU module,2200,0,4
+70,DC-North,NVLink switch tray,5000,1200,2
+70,DC-Central,NVLink switch tray,2900,0,0
+70,DC-South,NVLink switch tray,2200,0,0
+70,DC-North,Power supply,5000,1200,11
+70,DC-Central,Power supply,2900,0,2
+70,DC-South,Power supply,2200,0,1
+70,DC-North,Fan module,5000,1200,16
+70,DC-Central,Fan module,2900,0,7
+70,DC-South,Fan module,2200,0,9
+70,DC-North,400G network card,5000,1200,5
+70,DC-Central,400G network card,2900,0,2
+70,DC-South,400G network card,2200,0,2
+70,DC-North,NVMe SSD,5000,1200,5
+70,DC-Central,NVMe SSD,2900,0,0
+70,DC-South,NVMe SSD,2200,0,1
+70,DC-North,Memory DIMM,5000,1200,7
+70,DC-Central,Memory DIMM,2900,0,6
+70,DC-South,Memory DIMM,2200,0,1
+70,DC-North,Coolant pump,5000,1200,2
+70,DC-Central,Coolant pump,2900,0,3
+70,DC-South,Coolant pump,2200,0,2
+71,DC-North,GPU module,5000,0,18
+71,DC-Central,GPU module,2900,0,14
+71,DC-South,GPU module,2200,0,9
+71,DC-North,NVLink switch tray,5000,0,1
+71,DC-Central,NVLink switch tray,2900,0,1
+71,DC-South,NVLink switch tray,2200,0,0
+71,DC-North,Power supply,5000,0,9
+71,DC-Central,Power supply,2900,0,4
+71,DC-South,Power supply,2200,0,2
+71,DC-North,Fan module,5000,0,12
+71,DC-Central,Fan module,2900,0,5
+71,DC-South,Fan module,2200,0,4
+71,DC-North,400G network card,5000,0,6
+71,DC-Central,400G network card,2900,0,1
+71,DC-South,400G network card,2200,0,2
+71,DC-North,NVMe SSD,5000,0,2
+71,DC-Central,NVMe SSD,2900,0,4
+71,DC-South,NVMe SSD,2200,0,2
+71,DC-North,Memory DIMM,5000,0,8
+71,DC-Central,Memory DIMM,2900,0,5
+71,DC-South,Memory DIMM,2200,0,4
+71,DC-North,Coolant pump,5000,0,2
+71,DC-Central,Coolant pump,2900,0,1
+71,DC-South,Coolant pump,2200,0,0
+72,DC-North,GPU module,5000,0,20
+72,DC-Central,GPU module,2900,0,10
+72,DC-South,GPU module,2200,0,9
+72,DC-North,NVLink switch tray,5000,0,0
+72,DC-Central,NVLink switch tray,2900,0,1
+72,DC-South,NVLink switch tray,2200,0,0
+72,DC-North,Power supply,5000,0,2
+72,DC-Central,Power supply,2900,0,4
+72,DC-South,Power supply,2200,0,3
+72,DC-North,Fan module,5000,0,16
+72,DC-Central,Fan module,2900,0,8
+72,DC-South,Fan module,2200,0,5
+72,DC-North,400G network card,5000,0,6
+72,DC-Central,400G network card,2900,0,2
+72,DC-South,400G network card,2200,0,2
+72,DC-North,NVMe SSD,5000,0,3
+72,DC-Central,NVMe SSD,2900,0,2
+72,DC-South,NVMe SSD,2200,0,1
+72,DC-North,Memory DIMM,5000,0,13
+72,DC-Central,Memory DIMM,2900,0,2
+72,DC-South,Memory DIMM,2200,0,2
+72,DC-North,Coolant pump,5000,0,2
+72,DC-Central,Coolant pump,2900,0,3
+72,DC-South,Coolant pump,2200,0,0
+73,DC-North,GPU module,5000,0,24
+73,DC-Central,GPU module,2900,0,14
+73,DC-South,GPU module,2200,0,4
+73,DC-North,NVLink switch tray,5000,0,1
+73,DC-Central,NVLink switch tray,2900,0,1
+73,DC-South,NVLink switch tray,2200,0,1
+73,DC-North,Power supply,5000,0,4
+73,DC-Central,Power supply,2900,0,4
+73,DC-South,Power supply,2200,0,1
+73,DC-North,Fan module,5000,0,6
+73,DC-Central,Fan module,2900,0,3
+73,DC-South,Fan module,2200,0,8
+73,DC-North,400G network card,5000,0,4
+73,DC-Central,400G network card,2900,0,0
+73,DC-South,400G network card,2200,0,2
+73,DC-North,NVMe SSD,5000,0,3
+73,DC-Central,NVMe SSD,2900,0,0
+73,DC-South,NVMe SSD,2200,0,2
+73,DC-North,Memory DIMM,5000,0,8
+73,DC-Central,Memory DIMM,2900,0,3
+73,DC-South,Memory DIMM,2200,0,5
+73,DC-North,Coolant pump,5000,0,0
+73,DC-Central,Coolant pump,2900,0,0
+73,DC-South,Coolant pump,2200,0,1
+74,DC-North,GPU module,5000,0,13
+74,DC-Central,GPU module,2900,0,8
+74,DC-South,GPU module,2200,0,4
+74,DC-North,NVLink switch tray,5000,0,0
+74,DC-Central,NVLink switch tray,2900,0,1
+74,DC-South,NVLink switch tray,2200,0,2
+74,DC-North,Power supply,5000,0,5
+74,DC-Central,Power supply,2900,0,3
+74,DC-South,Power supply,2200,0,3
+74,DC-North,Fan module,5000,0,11
+74,DC-Central,Fan module,2900,0,6
+74,DC-South,Fan module,2200,0,5
+74,DC-North,400G network card,5000,0,4
+74,DC-Central,400G network card,2900,0,3
+74,DC-South,400G network card,2200,0,0
+74,DC-North,NVMe SSD,5000,0,4
+74,DC-Central,NVMe SSD,2900,0,1
+74,DC-South,NVMe SSD,2200,0,0
+74,DC-North,Memory DIMM,5000,0,10
+74,DC-Central,Memory DIMM,2900,0,7
+74,DC-South,Memory DIMM,2200,0,5
+74,DC-North,Coolant pump,5000,0,1
+74,DC-Central,Coolant pump,2900,0,3
+74,DC-South,Coolant pump,2200,0,0
+75,DC-North,GPU module,5000,0,20
+75,DC-Central,GPU module,2900,0,14
+75,DC-South,GPU module,2200,0,8
+75,DC-North,NVLink switch tray,5000,0,2
+75,DC-Central,NVLink switch tray,2900,0,1
+75,DC-South,NVLink switch tray,2200,0,2
+75,DC-North,Power supply,5000,0,8
+75,DC-Central,Power supply,2900,0,7
+75,DC-South,Power supply,2200,0,3
+75,DC-North,Fan module,5000,0,9
+75,DC-Central,Fan module,2900,0,4
+75,DC-South,Fan module,2200,0,4
+75,DC-North,400G network card,5000,0,5
+75,DC-Central,400G network card,2900,0,5
+75,DC-South,400G network card,2200,0,2
+75,DC-North,NVMe SSD,5000,0,2
+75,DC-Central,NVMe SSD,2900,0,0
+75,DC-South,NVMe SSD,2200,0,0
+75,DC-North,Memory DIMM,5000,0,8
+75,DC-Central,Memory DIMM,2900,0,2
+75,DC-South,Memory DIMM,2200,0,2
+75,DC-North,Coolant pump,5000,0,5
+75,DC-Central,Coolant pump,2900,0,0
+75,DC-South,Coolant pump,2200,0,1
+76,DC-North,GPU module,5000,0,18
+76,DC-Central,GPU module,2900,0,6
+76,DC-South,GPU module,2200,0,14
+76,DC-North,NVLink switch tray,5000,0,2
+76,DC-Central,NVLink switch tray,2900,0,4
+76,DC-South,NVLink switch tray,2200,0,0
+76,DC-North,Power supply,5000,0,3
+76,DC-Central,Power supply,2900,0,8
+76,DC-South,Power supply,2200,0,0
+76,DC-North,Fan module,5000,0,23
+76,DC-Central,Fan module,2900,0,8
+76,DC-South,Fan module,2200,0,6
+76,DC-North,400G network card,5000,0,1
+76,DC-Central,400G network card,2900,0,3
+76,DC-South,400G network card,2200,0,3
+76,DC-North,NVMe SSD,5000,0,0
+76,DC-Central,NVMe SSD,2900,0,1
+76,DC-South,NVMe SSD,2200,0,1
+76,DC-North,Memory DIMM,5000,0,8
+76,DC-Central,Memory DIMM,2900,0,8
+76,DC-South,Memory DIMM,2200,0,3
+76,DC-North,Coolant pump,5000,0,2
+76,DC-Central,Coolant pump,2900,0,3
+76,DC-South,Coolant pump,2200,0,0
+77,DC-North,GPU module,5000,0,15
+77,DC-Central,GPU module,2900,0,16
+77,DC-South,GPU module,2200,0,9
+77,DC-North,NVLink switch tray,5000,0,1
+77,DC-Central,NVLink switch tray,2900,0,0
+77,DC-South,NVLink switch tray,2200,0,0
+77,DC-North,Power supply,5000,0,6
+77,DC-Central,Power supply,2900,0,7
+77,DC-South,Power supply,2200,0,1
+77,DC-North,Fan module,5000,0,9
+77,DC-Central,Fan module,2900,0,9
+77,DC-South,Fan module,2200,0,5
+77,DC-North,400G network card,5000,0,4
+77,DC-Central,400G network card,2900,0,1
+77,DC-South,400G network card,2200,0,2
+77,DC-North,NVMe SSD,5000,0,1
+77,DC-Central,NVMe SSD,2900,0,0
+77,DC-South,NVMe SSD,2200,0,1
+77,DC-North,Memory DIMM,5000,0,9
+77,DC-Central,Memory DIMM,2900,0,2
+77,DC-South,Memory DIMM,2200,0,2
+77,DC-North,Coolant pump,5000,0,4
+77,DC-Central,Coolant pump,2900,0,1
+77,DC-South,Coolant pump,2200,0,2
+78,DC-North,GPU module,5000,0,32
+78,DC-Central,GPU module,2900,0,12
+78,DC-South,GPU module,2200,0,10
+78,DC-North,NVLink switch tray,5000,0,4
+78,DC-Central,NVLink switch tray,2900,0,0
+78,DC-South,NVLink switch tray,2200,0,0
+78,DC-North,Power supply,5000,0,7
+78,DC-Central,Power supply,2900,0,5
+78,DC-South,Power supply,2200,0,3
+78,DC-North,Fan module,5000,0,11
+78,DC-Central,Fan module,2900,0,2
+78,DC-South,Fan module,2200,0,9
+78,DC-North,400G network card,5000,0,3
+78,DC-Central,400G network card,2900,0,3
+78,DC-South,400G network card,2200,0,1
+78,DC-North,NVMe SSD,5000,0,2
+78,DC-Central,NVMe SSD,2900,0,1
+78,DC-South,NVMe SSD,2200,0,2
+78,DC-North,Memory DIMM,5000,0,14
+78,DC-Central,Memory DIMM,2900,0,9
+78,DC-South,Memory DIMM,2200,0,2
+78,DC-North,Coolant pump,5000,0,3
+78,DC-Central,Coolant pump,2900,0,3
+78,DC-South,Coolant pump,2200,0,0
+79,DC-North,GPU module,5000,0,11
+79,DC-Central,GPU module,2900,0,15
+79,DC-South,GPU module,2200,0,6
+79,DC-North,NVLink switch tray,5000,0,3
+79,DC-Central,NVLink switch tray,2900,0,0
+79,DC-South,NVLink switch tray,2200,0,0
+79,DC-North,Power supply,5000,0,5
+79,DC-Central,Power supply,2900,0,4
+79,DC-South,Power supply,2200,0,5
+79,DC-North,Fan module,5000,0,3
+79,DC-Central,Fan module,2900,0,4
+79,DC-South,Fan module,2200,0,10
+79,DC-North,400G network card,5000,0,0
+79,DC-Central,400G network card,2900,0,3
+79,DC-South,400G network card,2200,0,2
+79,DC-North,NVMe SSD,5000,0,3
+79,DC-Central,NVMe SSD,2900,0,0
+79,DC-South,NVMe SSD,2200,0,0
+79,DC-North,Memory DIMM,5000,0,9
+79,DC-Central,Memory DIMM,2900,0,2
+79,DC-South,Memory DIMM,2200,0,3
+79,DC-North,Coolant pump,5000,0,3
+79,DC-Central,Coolant pump,2900,0,2
+79,DC-South,Coolant pump,2200,0,2
+80,DC-North,GPU module,5000,0,20
+80,DC-Central,GPU module,2900,0,11
+80,DC-South,GPU module,3400,1200,22
+80,DC-North,NVLink switch tray,5000,0,0
+80,DC-Central,NVLink switch tray,2900,0,0
+80,DC-South,NVLink switch tray,3400,1200,6
+80,DC-North,Power supply,5000,0,3
+80,DC-Central,Power supply,2900,0,1
+80,DC-South,Power supply,3400,1200,8
+80,DC-North,Fan module,5000,0,17
+80,DC-Central,Fan module,2900,0,7
+80,DC-South,Fan module,3400,1200,14
+80,DC-North,400G network card,5000,0,5
+80,DC-Central,400G network card,2900,0,2
+80,DC-South,400G network card,3400,1200,4
+80,DC-North,NVMe SSD,5000,0,5
+80,DC-Central,NVMe SSD,2900,0,0
+80,DC-South,NVMe SSD,3400,1200,1
+80,DC-North,Memory DIMM,5000,0,12
+80,DC-Central,Memory DIMM,2900,0,8
+80,DC-South,Memory DIMM,3400,1200,17
+80,DC-North,Coolant pump,5000,0,3
+80,DC-Central,Coolant pump,2900,0,0
+80,DC-South,Coolant pump,3400,1200,4
+81,DC-North,GPU module,5000,0,20
+81,DC-Central,GPU module,2900,0,13
+81,DC-South,GPU module,3400,1200,19
+81,DC-North,NVLink switch tray,5000,0,3
+81,DC-Central,NVLink switch tray,2900,0,0
+81,DC-South,NVLink switch tray,3400,1200,1
+81,DC-North,Power supply,5000,0,7
+81,DC-Central,Power supply,2900,0,3
+81,DC-South,Power supply,3400,1200,11
+81,DC-North,Fan module,5000,0,10
+81,DC-Central,Fan module,2900,0,4
+81,DC-South,Fan module,3400,1200,12
+81,DC-North,400G network card,5000,0,3
+81,DC-Central,400G network card,2900,0,1
+81,DC-South,400G network card,3400,1200,2
+81,DC-North,NVMe SSD,5000,0,3
+81,DC-Central,NVMe SSD,2900,0,0
+81,DC-South,NVMe SSD,3400,1200,1
+81,DC-North,Memory DIMM,5000,0,4
+81,DC-Central,Memory DIMM,2900,0,1
+81,DC-South,Memory DIMM,3400,1200,11
+81,DC-North,Coolant pump,5000,0,3
+81,DC-Central,Coolant pump,2900,0,0
+81,DC-South,Coolant pump,3400,1200,4
+82,DC-North,GPU module,5000,0,23
+82,DC-Central,GPU module,2900,0,9
+82,DC-South,GPU module,3400,1200,22
+82,DC-North,NVLink switch tray,5000,0,3
+82,DC-Central,NVLink switch tray,2900,0,0
+82,DC-South,NVLink switch tray,3400,1200,0
+82,DC-North,Power supply,5000,0,6
+82,DC-Central,Power supply,2900,0,2
+82,DC-South,Power supply,3400,1200,7
+82,DC-North,Fan module,5000,0,13
+82,DC-Central,Fan module,2900,0,4
+82,DC-South,Fan module,3400,1200,14
+82,DC-North,400G network card,5000,0,3
+82,DC-Central,400G network card,2900,0,4
+82,DC-South,400G network card,3400,1200,5
+82,DC-North,NVMe SSD,5000,0,2
+82,DC-Central,NVMe SSD,2900,0,3
+82,DC-South,NVMe SSD,3400,1200,2
+82,DC-North,Memory DIMM,5000,0,8
+82,DC-Central,Memory DIMM,2900,0,8
+82,DC-South,Memory DIMM,3400,1200,10
+82,DC-North,Coolant pump,5000,0,4
+82,DC-Central,Coolant pump,2900,0,0
+82,DC-South,Coolant pump,3400,1200,2
+83,DC-North,GPU module,5000,0,11
+83,DC-Central,GPU module,2900,0,15
+83,DC-South,GPU module,3400,1200,29
+83,DC-North,NVLink switch tray,5000,0,2
+83,DC-Central,NVLink switch tray,2900,0,1
+83,DC-South,NVLink switch tray,3400,1200,1
+83,DC-North,Power supply,5000,0,3
+83,DC-Central,Power supply,2900,0,3
+83,DC-South,Power supply,3400,1200,4
+83,DC-North,Fan module,5000,0,13
+83,DC-Central,Fan module,2900,0,6
+83,DC-South,Fan module,3400,1200,9
+83,DC-North,400G network card,5000,0,6
+83,DC-Central,400G network card,2900,0,2
+83,DC-South,400G network card,3400,1200,8
+83,DC-North,NVMe SSD,5000,0,6
+83,DC-Central,NVMe SSD,2900,0,1
+83,DC-South,NVMe SSD,3400,1200,4
+83,DC-North,Memory DIMM,5000,0,7
+83,DC-Central,Memory DIMM,2900,0,3
+83,DC-South,Memory DIMM,3400,1200,9
+83,DC-North,Coolant pump,5000,0,3
+83,DC-Central,Coolant pump,2900,0,1
+83,DC-South,Coolant pump,3400,1200,5
+84,DC-North,GPU module,5000,0,20
+84,DC-Central,GPU module,2900,0,12
+84,DC-South,GPU module,3400,1200,21
+84,DC-North,NVLink switch tray,5000,0,2
+84,DC-Central,NVLink switch tray,2900,0,0
+84,DC-South,NVLink switch tray,3400,1200,0
+84,DC-North,Power supply,5000,0,10
+84,DC-Central,Power supply,2900,0,2
+84,DC-South,Power supply,3400,1200,7
+84,DC-North,Fan module,5000,0,11
+84,DC-Central,Fan module,2900,0,3
+84,DC-South,Fan module,3400,1200,11
+84,DC-North,400G network card,5000,0,5
+84,DC-Central,400G network card,2900,0,1
+84,DC-South,400G network card,3400,1200,5
+84,DC-North,NVMe SSD,5000,0,6
+84,DC-Central,NVMe SSD,2900,0,2
+84,DC-South,NVMe SSD,3400,1200,5
+84,DC-North,Memory DIMM,5000,0,11
+84,DC-Central,Memory DIMM,2900,0,5
+84,DC-South,Memory DIMM,3400,1200,8
+84,DC-North,Coolant pump,5000,0,3
+84,DC-Central,Coolant pump,2900,0,0
+84,DC-South,Coolant pump,3400,1200,5
+85,DC-North,GPU module,5000,0,23
+85,DC-Central,GPU module,2900,0,7
+85,DC-South,GPU module,3400,1200,19
+85,DC-North,NVLink switch tray,5000,0,0
+85,DC-Central,NVLink switch tray,2900,0,3
+85,DC-South,NVLink switch tray,3400,1200,3
+85,DC-North,Power supply,5000,0,2
+85,DC-Central,Power supply,2900,0,2
+85,DC-South,Power supply,3400,1200,11
+85,DC-North,Fan module,5000,0,10
+85,DC-Central,Fan module,2900,0,5
+85,DC-South,Fan module,3400,1200,13
+85,DC-North,400G network card,5000,0,3
+85,DC-Central,400G network card,2900,0,2
+85,DC-South,400G network card,3400,1200,3
+85,DC-North,NVMe SSD,5000,0,2
+85,DC-Central,NVMe SSD,2900,0,3
+85,DC-South,NVMe SSD,3400,1200,3
+85,DC-North,Memory DIMM,5000,0,11
+85,DC-Central,Memory DIMM,2900,0,11
+85,DC-South,Memory DIMM,3400,1200,16
+85,DC-North,Coolant pump,5000,0,6
+85,DC-Central,Coolant pump,2900,0,0
+85,DC-South,Coolant pump,3400,1200,2
+86,DC-North,GPU module,5000,0,15
+86,DC-Central,GPU module,2900,0,10
+86,DC-South,GPU module,3400,1200,31
+86,DC-North,NVLink switch tray,5000,0,1
+86,DC-Central,NVLink switch tray,2900,0,1
+86,DC-South,NVLink switch tray,3400,1200,0
+86,DC-North,Power supply,5000,0,8
+86,DC-Central,Power supply,2900,0,4
+86,DC-South,Power supply,3400,1200,11
+86,DC-North,Fan module,5000,0,15
+86,DC-Central,Fan module,2900,0,3
+86,DC-South,Fan module,3400,1200,7
+86,DC-North,400G network card,5000,0,4
+86,DC-Central,400G network card,2900,0,4
+86,DC-South,400G network card,3400,1200,6
+86,DC-North,NVMe SSD,5000,0,4
+86,DC-Central,NVMe SSD,2900,0,1
+86,DC-South,NVMe SSD,3400,1200,3
+86,DC-North,Memory DIMM,5000,0,17
+86,DC-Central,Memory DIMM,2900,0,5
+86,DC-South,Memory DIMM,3400,1200,10
+86,DC-North,Coolant pump,5000,0,0
+86,DC-Central,Coolant pump,2900,0,2
+86,DC-South,Coolant pump,3400,1200,3
+87,DC-North,GPU module,5000,0,23
+87,DC-Central,GPU module,2900,0,19
+87,DC-South,GPU module,3400,1200,14
+87,DC-North,NVLink switch tray,5000,0,2
+87,DC-Central,NVLink switch tray,2900,0,0
+87,DC-South,NVLink switch tray,3400,1200,0
+87,DC-North,Power supply,5000,0,3
+87,DC-Central,Power supply,2900,0,3
+87,DC-South,Power supply,3400,1200,5
+87,DC-North,Fan module,5000,0,16
+87,DC-Central,Fan module,2900,0,7
+87,DC-South,Fan module,3400,1200,11
+87,DC-North,400G network card,5000,0,7
+87,DC-Central,400G network card,2900,0,2
+87,DC-South,400G network card,3400,1200,4
+87,DC-North,NVMe SSD,5000,0,2
+87,DC-Central,NVMe SSD,2900,0,0
+87,DC-South,NVMe SSD,3400,1200,2
+87,DC-North,Memory DIMM,5000,0,9
+87,DC-Central,Memory DIMM,2900,0,3
+87,DC-South,Memory DIMM,3400,1200,8
+87,DC-North,Coolant pump,5000,0,4
+87,DC-Central,Coolant pump,2900,0,1
+87,DC-South,Coolant pump,3400,1200,2
+88,DC-North,GPU module,5000,0,10
+88,DC-Central,GPU module,3900,1000,19
+88,DC-South,GPU module,3400,0,14
+88,DC-North,NVLink switch tray,5000,0,0
+88,DC-Central,NVLink switch tray,3900,1000,2
+88,DC-South,NVLink switch tray,3400,0,0
+88,DC-North,Power supply,5000,0,5
+88,DC-Central,Power supply,3900,1000,5
+88,DC-South,Power supply,3400,0,5
+88,DC-North,Fan module,5000,0,6
+88,DC-Central,Fan module,3900,1000,21
+88,DC-South,Fan module,3400,0,8
+88,DC-North,400G network card,5000,0,4
+88,DC-Central,400G network card,3900,1000,5
+88,DC-South,400G network card,3400,0,5
+88,DC-North,NVMe SSD,5000,0,4
+88,DC-Central,NVMe SSD,3900,1000,1
+88,DC-South,NVMe SSD,3400,0,1
+88,DC-North,Memory DIMM,5000,0,12
+88,DC-Central,Memory DIMM,3900,1000,13
+88,DC-South,Memory DIMM,3400,0,7
+88,DC-North,Coolant pump,5000,0,1
+88,DC-Central,Coolant pump,3900,1000,4
+88,DC-South,Coolant pump,3400,0,3
+89,DC-North,GPU module,5000,0,24
+89,DC-Central,GPU module,3900,1000,13
+89,DC-South,GPU module,3400,0,11
+89,DC-North,NVLink switch tray,5000,0,0
+89,DC-Central,NVLink switch tray,3900,1000,1
+89,DC-South,NVLink switch tray,3400,0,4
+89,DC-North,Power supply,5000,0,8
+89,DC-Central,Power supply,3900,1000,5
+89,DC-South,Power supply,3400,0,8
+89,DC-North,Fan module,5000,0,13
+89,DC-Central,Fan module,3900,1000,12
+89,DC-South,Fan module,3400,0,6
+89,DC-North,400G network card,5000,0,5
+89,DC-Central,400G network card,3900,1000,3
+89,DC-South,400G network card,3400,0,2
+89,DC-North,NVMe SSD,5000,0,3
+89,DC-Central,NVMe SSD,3900,1000,2
+89,DC-South,NVMe SSD,3400,0,1
+89,DC-North,Memory DIMM,5000,0,8
+89,DC-Central,Memory DIMM,3900,1000,5
+89,DC-South,Memory DIMM,3400,0,8
+89,DC-North,Coolant pump,5000,0,3
+89,DC-Central,Coolant pump,3900,1000,1
+89,DC-South,Coolant pump,3400,0,5
+90,DC-North,GPU module,5000,0,21
+90,DC-Central,GPU module,3900,1000,19
+90,DC-South,GPU module,3400,0,15
+90,DC-North,NVLink switch tray,5000,0,3
+90,DC-Central,NVLink switch tray,3900,1000,4
+90,DC-South,NVLink switch tray,3400,0,1
+90,DC-North,Power supply,5000,0,5
+90,DC-Central,Power supply,3900,1000,7
+90,DC-South,Power supply,3400,0,11
+90,DC-North,Fan module,5000,0,11
+90,DC-Central,Fan module,3900,1000,17
+90,DC-South,Fan module,3400,0,6
+90,DC-North,400G network card,5000,0,5
+90,DC-Central,400G network card,3900,1000,3
+90,DC-South,400G network card,3400,0,1
+90,DC-North,NVMe SSD,5000,0,1
+90,DC-Central,NVMe SSD,3900,1000,3
+90,DC-South,NVMe SSD,3400,0,1
+90,DC-North,Memory DIMM,5000,0,10
+90,DC-Central,Memory DIMM,3900,1000,7
+90,DC-South,Memory DIMM,3400,0,6
+90,DC-North,Coolant pump,5000,0,4
+90,DC-Central,Coolant pump,3900,1000,2
+90,DC-South,Coolant pump,3400,0,2
+91,DC-North,GPU module,5000,0,18
+91,DC-Central,GPU module,3900,1000,18
+91,DC-South,GPU module,3400,0,12
+91,DC-North,NVLink switch tray,5000,0,1
+91,DC-Central,NVLink switch tray,3900,1000,3
+91,DC-South,NVLink switch tray,3400,0,0
+91,DC-North,Power supply,5000,0,5
+91,DC-Central,Power supply,3900,1000,10
+91,DC-South,Power supply,3400,0,6
+91,DC-North,Fan module,5000,0,14
+91,DC-Central,Fan module,3900,1000,8
+91,DC-South,Fan module,3400,0,7
+91,DC-North,400G network card,5000,0,1
+91,DC-Central,400G network card,3900,1000,5
+91,DC-South,400G network card,3400,0,3
+91,DC-North,NVMe SSD,5000,0,0
+91,DC-Central,NVMe SSD,3900,1000,0
+91,DC-South,NVMe SSD,3400,0,1
+91,DC-North,Memory DIMM,5000,0,10
+91,DC-Central,Memory DIMM,3900,1000,9
+91,DC-South,Memory DIMM,3400,0,6
+91,DC-North,Coolant pump,5000,0,1
+91,DC-Central,Coolant pump,3900,1000,2
+91,DC-South,Coolant pump,3400,0,2
+92,DC-North,GPU module,5000,0,16
+92,DC-Central,GPU module,3900,1000,19
+92,DC-South,GPU module,3400,0,13
+92,DC-North,NVLink switch tray,5000,0,1
+92,DC-Central,NVLink switch tray,3900,1000,2
+92,DC-South,NVLink switch tray,3400,0,0
+92,DC-North,Power supply,5000,0,11
+92,DC-Central,Power supply,3900,1000,7
+92,DC-South,Power supply,3400,0,4
+92,DC-North,Fan module,5000,0,11
+92,DC-Central,Fan module,3900,1000,8
+92,DC-South,Fan module,3400,0,5
+92,DC-North,400G network card,5000,0,4
+92,DC-Central,400G network card,3900,1000,8
+92,DC-South,400G network card,3400,0,1
+92,DC-North,NVMe SSD,5000,0,3
+92,DC-Central,NVMe SSD,3900,1000,3
+92,DC-South,NVMe SSD,3400,0,1
+92,DC-North,Memory DIMM,5000,0,4
+92,DC-Central,Memory DIMM,3900,1000,17
+92,DC-South,Memory DIMM,3400,0,7
+92,DC-North,Coolant pump,5000,0,2
+92,DC-Central,Coolant pump,3900,1000,4
+92,DC-South,Coolant pump,3400,0,1
+93,DC-North,GPU module,5000,0,21
+93,DC-Central,GPU module,3900,1000,18
+93,DC-South,GPU module,3400,0,12
+93,DC-North,NVLink switch tray,5000,0,0
+93,DC-Central,NVLink switch tray,3900,1000,3
+93,DC-South,NVLink switch tray,3400,0,0
+93,DC-North,Power supply,5000,0,3
+93,DC-Central,Power supply,3900,1000,6
+93,DC-South,Power supply,3400,0,4
+93,DC-North,Fan module,5000,0,7
+93,DC-Central,Fan module,3900,1000,5
+93,DC-South,Fan module,3400,0,3
+93,DC-North,400G network card,5000,0,2
+93,DC-Central,400G network card,3900,1000,3
+93,DC-South,400G network card,3400,0,2
+93,DC-North,NVMe SSD,5000,0,1
+93,DC-Central,NVMe SSD,3900,1000,1
+93,DC-South,NVMe SSD,3400,0,0
+93,DC-North,Memory DIMM,5000,0,8
+93,DC-Central,Memory DIMM,3900,1000,15
+93,DC-South,Memory DIMM,3400,0,7
+93,DC-North,Coolant pump,5000,0,3
+93,DC-Central,Coolant pump,3900,1000,2
+93,DC-South,Coolant pump,3400,0,1
+94,DC-North,GPU module,5000,0,16
+94,DC-Central,GPU module,3900,1000,26
+94,DC-South,GPU module,3400,0,22
+94,DC-North,NVLink switch tray,5000,0,2
+94,DC-Central,NVLink switch tray,3900,1000,3
+94,DC-South,NVLink switch tray,3400,0,2
+94,DC-North,Power supply,5000,0,6
+94,DC-Central,Power supply,3900,1000,8
+94,DC-South,Power supply,3400,0,4
+94,DC-North,Fan module,5000,0,13
+94,DC-Central,Fan module,3900,1000,20
+94,DC-South,Fan module,3400,0,8
+94,DC-North,400G network card,5000,0,3
+94,DC-Central,400G network card,3900,1000,5
+94,DC-South,400G network card,3400,0,4
+94,DC-North,NVMe SSD,5000,0,3
+94,DC-Central,NVMe SSD,3900,1000,2
+94,DC-South,NVMe SSD,3400,0,1
+94,DC-North,Memory DIMM,5000,0,6
+94,DC-Central,Memory DIMM,3900,1000,8
+94,DC-South,Memory DIMM,3400,0,9
+94,DC-North,Coolant pump,5000,0,2
+94,DC-Central,Coolant pump,3900,1000,4
+94,DC-South,Coolant pump,3400,0,3
+95,DC-North,GPU module,5000,0,22
+95,DC-Central,GPU module,3900,1000,22
+95,DC-South,GPU module,3400,0,9
+95,DC-North,NVLink switch tray,5000,0,3
+95,DC-Central,NVLink switch tray,3900,1000,0
+95,DC-South,NVLink switch tray,3400,0,0
+95,DC-North,Power supply,5000,0,6
+95,DC-Central,Power supply,3900,1000,5
+95,DC-South,Power supply,3400,0,5
+95,DC-North,Fan module,5000,0,9
+95,DC-Central,Fan module,3900,1000,20
+95,DC-South,Fan module,3400,0,8
+95,DC-North,400G network card,5000,0,4
+95,DC-Central,400G network card,3900,1000,5
+95,DC-South,400G network card,3400,0,3
+95,DC-North,NVMe SSD,5000,0,2
+95,DC-Central,NVMe SSD,3900,1000,2
+95,DC-South,NVMe SSD,3400,0,0
+95,DC-North,Memory DIMM,5000,0,9
+95,DC-Central,Memory DIMM,3900,1000,11
+95,DC-South,Memory DIMM,3400,0,3
+95,DC-North,Coolant pump,5000,0,3
+95,DC-Central,Coolant pump,3900,1000,4
+95,DC-South,Coolant pump,3400,0,2
+96,DC-North,GPU module,6500,1500,36
+96,DC-Central,GPU module,3900,0,20
+96,DC-South,GPU module,3400,0,9
+96,DC-North,NVLink switch tray,6500,1500,2
+96,DC-Central,NVLink switch tray,3900,0,0
+96,DC-South,NVLink switch tray,3400,0,2
+96,DC-North,Power supply,6500,1500,8
+96,DC-Central,Power supply,3900,0,2
+96,DC-South,Power supply,3400,0,3
+96,DC-North,Fan module,6500,1500,22
+96,DC-Central,Fan module,3900,0,5
+96,DC-South,Fan module,3400,0,9
+96,DC-North,400G network card,6500,1500,13
+96,DC-Central,400G network card,3900,0,5
+96,DC-South,400G network card,3400,0,5
+96,DC-North,NVMe SSD,6500,1500,4
+96,DC-Central,NVMe SSD,3900,0,2
+96,DC-South,NVMe SSD,3400,0,0
+96,DC-North,Memory DIMM,6500,1500,9
+96,DC-Central,Memory DIMM,3900,0,10
+96,DC-South,Memory DIMM,3400,0,2
+96,DC-North,Coolant pump,6500,1500,4
+96,DC-Central,Coolant pump,3900,0,0
+96,DC-South,Coolant pump,3400,0,1
+97,DC-North,GPU module,6500,1500,31
+97,DC-Central,GPU module,3900,0,12
+97,DC-South,GPU module,3400,0,11
+97,DC-North,NVLink switch tray,6500,1500,3
+97,DC-Central,NVLink switch tray,3900,0,2
+97,DC-South,NVLink switch tray,3400,0,2
+97,DC-North,Power supply,6500,1500,14
+97,DC-Central,Power supply,3900,0,4
+97,DC-South,Power supply,3400,0,4
+97,DC-North,Fan module,6500,1500,24
+97,DC-Central,Fan module,3900,0,7
+97,DC-South,Fan module,3400,0,5
+97,DC-North,400G network card,6500,1500,6
+97,DC-Central,400G network card,3900,0,6
+97,DC-South,400G network card,3400,0,2
+97,DC-North,NVMe SSD,6500,1500,4
+97,DC-Central,NVMe SSD,3900,0,1
+97,DC-South,NVMe SSD,3400,0,0
+97,DC-North,Memory DIMM,6500,1500,22
+97,DC-Central,Memory DIMM,3900,0,6
+97,DC-South,Memory DIMM,3400,0,7
+97,DC-North,Coolant pump,6500,1500,4
+97,DC-Central,Coolant pump,3900,0,1
+97,DC-South,Coolant pump,3400,0,2
+98,DC-North,GPU module,6500,1500,32
+98,DC-Central,GPU module,3900,0,17
+98,DC-South,GPU module,3400,0,12
+98,DC-North,NVLink switch tray,6500,1500,2
+98,DC-Central,NVLink switch tray,3900,0,0
+98,DC-South,NVLink switch tray,3400,0,0
+98,DC-North,Power supply,6500,1500,14
+98,DC-Central,Power supply,3900,0,6
+98,DC-South,Power supply,3400,0,0
+98,DC-North,Fan module,6500,1500,25
+98,DC-Central,Fan module,3900,0,10
+98,DC-South,Fan module,3400,0,10
+98,DC-North,400G network card,6500,1500,10
+98,DC-Central,400G network card,3900,0,1
+98,DC-South,400G network card,3400,0,2
+98,DC-North,NVMe SSD,6500,1500,6
+98,DC-Central,NVMe SSD,3900,0,2
+98,DC-South,NVMe SSD,3400,0,1
+98,DC-North,Memory DIMM,6500,1500,12
+98,DC-Central,Memory DIMM,3900,0,8
+98,DC-South,Memory DIMM,3400,0,6
+98,DC-North,Coolant pump,6500,1500,4
+98,DC-Central,Coolant pump,3900,0,1
+98,DC-South,Coolant pump,3400,0,1
+99,DC-North,GPU module,6500,1500,33
+99,DC-Central,GPU module,3900,0,17
+99,DC-South,GPU module,3400,0,11
+99,DC-North,NVLink switch tray,6500,1500,0
+99,DC-Central,NVLink switch tray,3900,0,1
+99,DC-South,NVLink switch tray,3400,0,0
+99,DC-North,Power supply,6500,1500,8
+99,DC-Central,Power supply,3900,0,3
+99,DC-South,Power supply,3400,0,5
+99,DC-North,Fan module,6500,1500,22
+99,DC-Central,Fan module,3900,0,14
+99,DC-South,Fan module,3400,0,5
+99,DC-North,400G network card,6500,1500,5
+99,DC-Central,400G network card,3900,0,5
+99,DC-South,400G network card,3400,0,2
+99,DC-North,NVMe SSD,6500,1500,3
+99,DC-Central,NVMe SSD,3900,0,0
+99,DC-South,NVMe SSD,3400,0,0
+99,DC-North,Memory DIMM,6500,1500,18
+99,DC-Central,Memory DIMM,3900,0,5
+99,DC-South,Memory DIMM,3400,0,5
+99,DC-North,Coolant pump,6500,1500,4
+99,DC-Central,Coolant pump,3900,0,0
+99,DC-South,Coolant pump,3400,0,1
+100,DC-North,GPU module,6500,1500,36
+100,DC-Central,GPU module,3900,0,16
+100,DC-South,GPU module,3400,0,11
+100,DC-North,NVLink switch tray,6500,1500,1
+100,DC-Central,NVLink switch tray,3900,0,1
+100,DC-South,NVLink switch tray,3400,0,1
+100,DC-North,Power supply,6500,1500,10
+100,DC-Central,Power supply,3900,0,3
+100,DC-South,Power supply,3400,0,1
+100,DC-North,Fan module,6500,1500,17
+100,DC-Central,Fan module,3900,0,7
+100,DC-South,Fan module,3400,0,3
+100,DC-North,400G network card,6500,1500,10
+100,DC-Central,400G network card,3900,0,5
+100,DC-South,400G network card,3400,0,1
+100,DC-North,NVMe SSD,6500,1500,6
+100,DC-Central,NVMe SSD,3900,0,0
+100,DC-South,NVMe SSD,3400,0,3
+100,DC-North,Memory DIMM,6500,1500,15
+100,DC-Central,Memory DIMM,3900,0,7
+100,DC-South,Memory DIMM,3400,0,7
+100,DC-North,Coolant pump,6500,1500,4
+100,DC-Central,Coolant pump,3900,0,3
+100,DC-South,Coolant pump,3400,0,2
+101,DC-North,GPU module,6500,1500,35
+101,DC-Central,GPU module,3900,0,18
+101,DC-South,GPU module,3400,0,12
+101,DC-North,NVLink switch tray,6500,1500,3
+101,DC-Central,NVLink switch tray,3900,0,2
+101,DC-South,NVLink switch tray,3400,0,1
+101,DC-North,Power supply,6500,1500,6
+101,DC-Central,Power supply,3900,0,4
+101,DC-South,Power supply,3400,0,3
+101,DC-North,Fan module,6500,1500,25
+101,DC-Central,Fan module,3900,0,8
+101,DC-South,Fan module,3400,0,10
+101,DC-North,400G network card,6500,1500,4
+101,DC-Central,400G network card,3900,0,2
+101,DC-South,400G network card,3400,0,2
+101,DC-North,NVMe SSD,6500,1500,8
+101,DC-Central,NVMe SSD,3900,0,1
+101,DC-South,NVMe SSD,3400,0,1
+101,DC-North,Memory DIMM,6500,1500,23
+101,DC-Central,Memory DIMM,3900,0,4
+101,DC-South,Memory DIMM,3400,0,10
+101,DC-North,Coolant pump,6500,1500,4
+101,DC-Central,Coolant pump,3900,0,2
+101,DC-South,Coolant pump,3400,0,1
+102,DC-North,GPU module,6500,1500,43
+102,DC-Central,GPU module,3900,0,19
+102,DC-South,GPU module,3400,0,11
+102,DC-North,NVLink switch tray,6500,1500,3
+102,DC-Central,NVLink switch tray,3900,0,2
+102,DC-South,NVLink switch tray,3400,0,1
+102,DC-North,Power supply,6500,1500,16
+102,DC-Central,Power supply,3900,0,2
+102,DC-South,Power supply,3400,0,3
+102,DC-North,Fan module,6500,1500,21
+102,DC-Central,Fan module,3900,0,13
+102,DC-South,Fan module,3400,0,8
+102,DC-North,400G network card,6500,1500,8
+102,DC-Central,400G network card,3900,0,1
+102,DC-South,400G network card,3400,0,3
+102,DC-North,NVMe SSD,6500,1500,3
+102,DC-Central,NVMe SSD,3900,0,4
+102,DC-South,NVMe SSD,3400,0,0
+102,DC-North,Memory DIMM,6500,1500,21
+102,DC-Central,Memory DIMM,3900,0,10
+102,DC-South,Memory DIMM,3400,0,7
+102,DC-North,Coolant pump,6500,1500,3
+102,DC-Central,Coolant pump,3900,0,4
+102,DC-South,Coolant pump,3400,0,2
+103,DC-North,GPU module,6500,1500,25
+103,DC-Central,GPU module,3900,0,11
+103,DC-South,GPU module,3400,0,7
+103,DC-North,NVLink switch tray,6500,1500,1
+103,DC-Central,NVLink switch tray,3900,0,3
+103,DC-South,NVLink switch tray,3400,0,0
+103,DC-North,Power supply,6500,1500,6
+103,DC-Central,Power supply,3900,0,7
+103,DC-South,Power supply,3400,0,1
+103,DC-North,Fan module,6500,1500,18
+103,DC-Central,Fan module,3900,0,12
+103,DC-South,Fan module,3400,0,7
+103,DC-North,400G network card,6500,1500,12
+103,DC-Central,400G network card,3900,0,0
+103,DC-South,400G network card,3400,0,6
+103,DC-North,NVMe SSD,6500,1500,9
+103,DC-Central,NVMe SSD,3900,0,2
+103,DC-South,NVMe SSD,3400,0,0
+103,DC-North,Memory DIMM,6500,1500,22
+103,DC-Central,Memory DIMM,3900,0,3
+103,DC-South,Memory DIMM,3400,0,5
+103,DC-North,Coolant pump,6500,1500,1
+103,DC-Central,Coolant pump,3900,0,2
+103,DC-South,Coolant pump,3400,0,2

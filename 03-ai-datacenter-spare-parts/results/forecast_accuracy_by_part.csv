@@ -1,0 +1,33 @@
+method,part,wape_vs_actual,error_vs_true_rate,bias
+Moving average,GPU module,0.2806,0.2133,-0.0689
+Moving average,NVLink switch tray,0.8546,0.2949,-0.0445
+Moving average,Power supply,0.4448,0.278,-0.0369
+Moving average,Fan module,0.344,0.2121,-0.0765
+Moving average,400G network card,0.4357,0.2391,-0.0824
+Moving average,NVMe SSD,0.6069,0.3547,-0.128
+Moving average,Memory DIMM,0.3764,0.2424,-0.1021
+Moving average,Coolant pump,0.4946,0.3114,-0.0462
+Exponential smoothing,GPU module,0.2642,0.1907,-0.0663
+Exponential smoothing,NVLink switch tray,0.8301,0.2726,-0.0551
+Exponential smoothing,Power supply,0.425,0.227,-0.0387
+Exponential smoothing,Fan module,0.3375,0.1894,-0.0744
+Exponential smoothing,400G network card,0.4314,0.2012,-0.0826
+Exponential smoothing,NVMe SSD,0.5754,0.3096,-0.1157
+Exponential smoothing,Memory DIMM,0.3473,0.2156,-0.0968
+Exponential smoothing,Coolant pump,0.4687,0.276,-0.044
+Croston,GPU module,0.2803,0.212,-0.1097
+Croston,NVLink switch tray,0.8216,0.2662,-0.1805
+Croston,Power supply,0.4259,0.243,-0.0884
+Croston,Fan module,0.3443,0.2066,-0.1205
+Croston,400G network card,0.4442,0.221,-0.1405
+Croston,NVMe SSD,0.5887,0.271,-0.1252
+Croston,Memory DIMM,0.3606,0.2349,-0.1467
+Croston,Coolant pump,0.479,0.274,-0.0945
+Fleet-aware,GPU module,0.1853,0.0254,0.024
+Fleet-aware,NVLink switch tray,0.7969,0.1155,-0.0472
+Fleet-aware,Power supply,0.3585,0.0777,0.0081
+Fleet-aware,Fan module,0.2618,0.0304,0.0506
+Fleet-aware,400G network card,0.3708,0.0619,-0.0373
+Fleet-aware,NVMe SSD,0.6133,0.183,0.0626
+Fleet-aware,Memory DIMM,0.2822,0.0391,-0.0188
+Fleet-aware,Coolant pump,0.4351,0.09,0.1299

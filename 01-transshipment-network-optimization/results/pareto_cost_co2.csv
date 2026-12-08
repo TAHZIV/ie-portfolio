@@ -1,0 +1,9 @@
+co2_tons_per_week,weekly_cost,hubs_open,hubs,co2_cut_vs_cost_optimal,extra_cost_vs_cost_optimal,marginal_cost_per_ton_co2
+166.4875,205938.7444,4,"Chicago, IL, Memphis, TN, Kansas City, MO, Columbus, OH",0.0,0.0,
+163.8769,206210.6183,4,"Chicago, IL, Memphis, TN, Kansas City, MO, Columbus, OH",0.0157,0.0013,104.1
+156.9188,207009.1278,4,"St. Louis, MO, Memphis, TN, Kansas City, MO, Columbus, OH",0.0575,0.0052,114.8
+156.045,207100.1182,4,"St. Louis, MO, Memphis, TN, Kansas City, MO, Columbus, OH",0.0627,0.0056,104.1
+153.4344,209873.6245,5,"Chicago, IL, St. Louis, MO, Memphis, TN, Kansas City, MO, Columbus, OH",0.0784,0.0191,1062.4
+150.8238,210251.2069,5,"Chicago, IL, St. Louis, MO, Memphis, TN, Kansas City, MO, Columbus, OH",0.0941,0.0209,144.6
+148.2132,211686.4291,5,"Chicago, IL, St. Louis, MO, Memphis, TN, Kansas City, MO, Columbus, OH",0.1098,0.0279,549.8
+145.6026,219768.0417,6,"Chicago, IL, St. Louis, MO, Indianapolis, IN, Memphis, TN, Kansas City, MO, Columbus, OH",0.1254,0.0672,3095.7

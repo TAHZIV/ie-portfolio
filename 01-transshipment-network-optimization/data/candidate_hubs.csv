@@ -1,0 +1,7 @@
+name,lat,lon,fixed_cost,capacity_tons
+"Chicago, IL",41.88,-87.63,11000,1800
+"St. Louis, MO",38.63,-90.2,9000,1800
+"Indianapolis, IN",39.77,-86.16,8500,1500
+"Memphis, TN",35.15,-90.05,8000,1500
+"Kansas City, MO",39.1,-94.58,8500,1500
+"Columbus, OH",39.96,-83.0,8500,1500

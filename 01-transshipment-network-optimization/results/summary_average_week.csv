@@ -1,0 +1,4 @@
+,direct,inbound,outbound,handling,hub_fixed,spot_market,total,co2_tons,cost_per_ton,share_via_hubs,hubs_open
+direct_only,259670.434,0.0,0.0,0.0,0.0,0.0,259670.434,273.337,62.211,0.0,0
+deterministic_design,491.275,47969.662,104853.807,16624.0,36000.0,0.0,205938.744,166.487,49.338,0.996,4
+stochastic_design,491.275,47969.662,104853.807,16624.0,36000.0,0.0,205938.744,166.487,49.338,0.996,4

@@ -1,0 +1,27 @@
+type,from,to,tons_per_week
+mill->hub,"Gary, IN (mill)","Chicago, IL",1800.0
+hub->customer,"Chicago, IL","Milwaukee, WI",101.0
+hub->customer,"Chicago, IL","Madison, WI",265.0
+hub->customer,"Chicago, IL","Peoria, IL",237.0
+hub->customer,"Chicago, IL","Springfield, IL",185.0
+hub->customer,"Chicago, IL","Champaign, IL",182.0
+hub->customer,"Chicago, IL","Edwardsville, IL",286.0
+hub->customer,"Chicago, IL","Evansville, IN",100.0
+hub->customer,"Chicago, IL","Des Moines, IA",256.0
+hub->customer,"Chicago, IL","Grand Rapids, MI",188.0
+mill->hub,"Houston, TX (port)","Memphis, TN",314.0
+hub->customer,"Memphis, TN","Little Rock, AR",314.0
+mill->hub,"Gary, IN (mill)","Kansas City, MO",782.0
+hub->customer,"Kansas City, MO","Omaha, NE",262.0
+hub->customer,"Kansas City, MO","Wichita, KS",252.0
+hub->customer,"Kansas City, MO","Tulsa, OK",268.0
+mill->hub,"Pittsburgh, PA (mill)","Columbus, OH",1260.0
+hub->customer,"Columbus, OH","Fort Wayne, IN",230.0
+hub->customer,"Columbus, OH","Louisville, KY",128.0
+hub->customer,"Columbus, OH","Lexington, KY",102.0
+hub->customer,"Columbus, OH","Nashville, TN",206.0
+hub->customer,"Columbus, OH","Cincinnati, OH",203.0
+hub->customer,"Columbus, OH","Dayton, OH",110.0
+hub->customer,"Columbus, OH","Detroit, MI",281.0
+direct,"Gary, IN (mill)","Champaign, IL",1.0
+direct,"Gary, IN (mill)","Fort Wayne, IN",17.0

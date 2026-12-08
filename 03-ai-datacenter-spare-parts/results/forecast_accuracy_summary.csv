@@ -1,0 +1,5 @@
+method,wape_vs_actual,error_vs_true_rate,bias
+Moving average,0.4797,0.2682,-0.0732
+Exponential smoothing,0.4599,0.2353,-0.0717
+Croston,0.4681,0.2411,-0.1258
+Fleet-aware,0.413,0.0779,0.0215

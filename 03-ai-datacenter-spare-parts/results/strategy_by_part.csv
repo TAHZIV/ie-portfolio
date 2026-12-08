@@ -1,0 +1,11 @@
+,"A. 95% everywhere, smoothing forecast","A. 95% everywhere, smoothing forecast","A. 95% everywhere, smoothing forecast","B. 95% everywhere, fleet-aware forecast","B. 95% everywhere, fleet-aware forecast","B. 95% everywhere, fleet-aware forecast","C. Per-part service levels, fleet-aware","C. Per-part service levels, fleet-aware","C. Per-part service levels, fleet-aware",D. C + one shared pool,D. C + one shared pool,D. C + one shared pool
+,holding_cost,downtime_cost,fill_rate,holding_cost,downtime_cost,fill_rate,holding_cost,downtime_cost,fill_rate,holding_cost,downtime_cost,fill_rate
+part,,,,,,,,,,,,
+GPU module,367844.471,519638.0,0.963,414189.663,2583.0,1.0,431301.202,1904.0,1.0,363608.413,727576.0,1.0
+NVLink switch tray,21760.077,52913.0,0.945,19336.692,27727.0,0.969,24393.154,11004.0,0.987,15745.385,60603.0,0.993
+Power supply,2864.187,24094.0,0.99,2797.096,4277.0,0.998,3909.306,245.0,1.0,2807.579,218035.0,1.0
+Fan module,772.635,8848.0,0.997,878.129,133.0,1.0,1160.353,7.0,1.0,907.28,437142.0,1.0
+400G network card,4910.504,23352.0,0.987,4963.662,6188.0,0.996,6981.635,532.0,1.0,4566.012,145712.0,1.0
+NVMe SSD,808.446,16121.0,0.981,929.696,4928.0,0.994,1357.412,553.0,0.999,977.512,87096.0,1.0
+Memory DIMM,1528.065,13433.0,0.995,1607.2,259.0,1.0,2193.94,14.0,1.0,1640.921,349407.0,1.0
+Coolant pump,2349.493,67585.0,0.959,2744.706,10283.0,0.991,4114.272,1288.0,0.999,2815.52,109595.0,1.0

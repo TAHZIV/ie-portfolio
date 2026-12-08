@@ -1,0 +1,5 @@
+policy,gpu_hours,cost_per_day,requests,share_ttft_within_sla,p95_ttft_day,p99_ttft_day,minutes_p95_over_sla,worst_5min_p95_ttft
+Static (peak-sized),288.0,864.0,1743930,1.0,0.3324,0.537,0,0.3947
+Reactive (live utilization),182.0167,546.05,1743930,0.9504,1.6216,77.932,55,109.1333
+Predictive (optimized plan),165.0,495.0,1743930,0.9359,145.687,485.594,65,550.0374
+Hybrid (plan + reactive + 4 warm spares),278.0333,834.1,1743930,0.9999,0.3343,0.5501,0,1.3391
